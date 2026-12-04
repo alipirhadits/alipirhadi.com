@@ -6,13 +6,13 @@ const browser=await chromium.launch({headless:true,...(process.env.CHROME_PATH?{
 const results={date:'2026-12-04',pages:[],errors:[],screenshots:[],interactionChecks:[]};
 const context=await browser.newContext({viewport:{width:1440,height:1000}}),page=await context.newPage();
 page.on('pageerror',e=>results.errors.push(e.message));page.on('response',r=>{if(r.url().startsWith(base)&&r.status()>=400&&!r.url().includes('missing-test'))results.errors.push(`${r.status()} ${r.url()}`)});
-for(const lang of ['en','fa'])for(const [name,width,height] of [['desktop',1440,1000],['tablet',820,1180],['mobile',390,844]]){
+for(const lang of ['en','fa'])for(const [name,width,height] of [['desktop',1440,1000],['tablet',820,1180],['mobile',390,844],['compact',360,800],['small',320,740]]){
  await page.setViewportSize({width,height});
  for(const key of ['','about/','research/','publications/','projects/','gallery/','awards/','cv/','contact/']){
  const url=(lang==='fa'?'/fa/':'/')+key;await page.goto(base+url);await page.evaluate(()=>document.fonts.ready);
  const metrics=await page.evaluate(()=>({width:innerWidth,scroll:document.documentElement.scrollWidth,lang:document.documentElement.lang,dir:document.documentElement.dir,title:document.title,loadMs:Math.round(performance.getEntriesByType('navigation')[0].loadEventEnd),transferBytes:performance.getEntriesByType('resource').reduce((s,r)=>s+r.transferSize,0)}));
  assert(metrics.scroll<=width,`${url} ${name} overflow: ${metrics.scroll} > ${width}`);assert.equal(metrics.lang,lang);assert.equal(metrics.dir,lang==='fa'?'rtl':'ltr');results.pages.push({url,viewport:name,...metrics});
- if(!key){const file=`qa/screenshots/${lang}-${name}.png`;await page.screenshot({path:file,fullPage:true});results.screenshots.push(file)}
+ if(!key){assert.equal((await page.locator('h1').innerText()).replace(/\s+/g,' ').trim(),'Ali Pirhadi Tavandashti');assert.equal(await page.locator('[data-expertise]').count(),6);assert.equal(await page.locator('[data-featured-publication]').count(),3);assert.equal(await page.locator('.hero-actions a').count(),3);const file=`qa/screenshots/${lang}-${name}.png`;await page.screenshot({path:file,fullPage:true});results.screenshots.push(file)}
  }
 }
 await page.setViewportSize({width:1440,height:1000});await page.goto(base+'/publications/');

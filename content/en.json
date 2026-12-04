@@ -13,8 +13,8 @@
   "eyebrow": "COMPUTATIONAL ENGINEERING & RESEARCH",
   "heroA": "Understanding physics.",
   "heroB": "Engineering insight.",
-  "selected": "Selected first-author work",
-  "selectedIntro": "Computational methods, experimental evidence, and engineering applications.",
+  "selected": "Selected research",
+  "selectedIntro": "Three perspectives on modeling, measurement, and prediction.",
   "explore": "Explore research",
   "viewPubs": "View publications",
   "allPubs": "All publications",
@@ -104,5 +104,23 @@
   "contactBody": "My interests connect computational engineering, experimental research, and careful analysis of engineering data.",
   "readResearch": "Explore research areas",
   "academic": "Academic activities",
-  "academicBody": "Scientific writing, peer-reviewed publication, interdisciplinary collaboration, and conference participation."
+  "academicBody": "Scientific writing, peer-reviewed publication, interdisciplinary collaboration, and conference participation.",
+  "heroEyebrow": "PHYSICS · COMPUTATION · EVIDENCE",
+  "professionalSubtitle": "Computational Engineering & Research",
+  "specializationsLabel": "Engineering specializations",
+  "specializations": [
+    "CFD",
+    "Numerical Modeling",
+    "FEM",
+    "Experimental Research",
+    "Data Science"
+  ],
+  "expertiseLabel": "ENGINEERING EXPERTISE",
+  "expertiseTitle": "A foundation in physics.\nA breadth of engineering.",
+  "expertiseIntro": "Connecting fluids, structures, experiments, and data through physically grounded engineering analysis.",
+  "firstAuthorLabel": "First author",
+  "featuredProjects": "Selected engineering projects",
+  "featuredMedia": "Scientific perspectives",
+  "recognitionTitle": "Research, recognized.",
+  "milestonesTitle": "Professional milestones"
 }

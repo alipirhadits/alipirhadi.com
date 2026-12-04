@@ -1,4 +1,4 @@
-# Website quality review — 4 December 2026
+# Phase 2 design and quality review — 4 December 2026
 
 ## Implementation and release scope
 
@@ -6,26 +6,44 @@
 
 The website contains 12 verified bibliographic records: 5 first-author works, 2 collaborative civil/transportation works, 4 collaborative agricultural works, and 1 separately labeled preprint. Of the five first-author works, one is a published conference proceedings paper. The inventory therefore contains 10 journal articles, 1 conference proceedings paper, and 1 preprint. Counts do not represent citation metrics. No collaborative agricultural article is featured on the homepage.
 
+## Visual design and professional identity refinement
+
+The existing static/bilingual architecture was retained. The official name is now the dominant H1 in both languages, followed by the professional subtitle, specialization line, visible doctoral affiliation, and Research/Publications/CV links. The original slogan is secondary. The AP monogram and single-entry photograph configuration remain intact.
+
+The homepage presents six equal expertise areas with geometric line icons: CFD, FEM, experimental research/model validation, civil/pavement engineering, heat/mass transfer, and engineering data science/predictive modeling. Icons and mesh are conceptual decoration, not scientific evidence. Three publication cards feature the porous-media, warehouse forecasting, and pavement FEM papers, in that order, using existing verified metadata. All five first-author works remain prominent on the Publications page and web CV.
+
+The duplicated publication timeline and separate repeated methods strip were removed from the homepage. Approved news can still appear as milestones. Featured project/media sections render only when approved, featured records are present; projects must also be public. Approval-gate checks cover rejected and approved records. No fictional project, broken placeholder, generated photograph, or fabricated scientific media was added.
+
+Secondary typography, citation authors, mobile controls, card spacing, and Persian research wording were refined. Original bibliographic metadata was compared with the previous commit and is unchanged; only five Persian research summaries were edited. No dependencies were added.
+
 ## Functional and responsive checks
 
-- Static checks passed for all 20 pages and 406 internal link/asset references, translation-key parity, structured JSON validity, publication ID/DOI uniqueness, source/author completeness, authorship hierarchy, CNAME preservation, and `.nojekyll`.
-- Browser checks passed across all 18 content pages at 1440×1000, 820×1180, and 390×844: 54 page/viewport combinations, correct document language/direction, and no horizontal overflow.
+- Static checks passed for all 20 pages and 400 internal link/asset references, translation-key parity, structured JSON validity, publication ID/DOI uniqueness, source/author completeness, authorship hierarchy, CNAME preservation, and `.nojekyll`.
+- Browser checks passed across all 18 content pages at 1440×1000, 820×1180, 390×844, 360×800, and 320×740: 90 page/viewport combinations, correct document language/direction, and no horizontal overflow.
 - Publication title search, empty results, reset, combined year/authorship filters, research-area filter, type filter, all three sort orders, and Persian search were exercised.
 - Theme switching and persistence across reload, equivalent-page language switching, mobile menu opening/dismissal, Escape focus return, and reduced-motion styles passed.
 - Bilingual BibTeX download links and local assets resolve. Custom 404 response and recovery link passed on the local preview server.
 - No browser JavaScript errors or failed local resources were recorded during the page/viewport suite.
-- A decorative-mesh tablet overflow found during testing was fixed. Accessible brand labels identified by Lighthouse were corrected.
+- Identity H1, six-area expertise, three homepage publication cards, and all three hero links are checked across languages/viewports. Public-approval gates for future homepage assets passed.
+- A light-mode contrast issue in the expertise numbers was found and corrected; the final 36 accessibility audits passed. Previous overflow and accessible-brand-label fixes remain in place.
 
 ## Rendered inspection and screenshots
 
-Real Chromium screenshots were generated in the local ignored `qa/screenshots/` folder:
+26 original-resolution review screenshots were captured in the local ignored `qa/screenshots/` folder, at device scale 1 with no resizing. Desktop viewport is 1440×1000; mobile viewport is 390×844. Reduced motion and stable scroll positions were used for repeatable captures.
 
-| Language | Desktop | Tablet | Mobile |
-|---|---|---|---|
-| English | `en-desktop.png` | `en-tablet.png` | `en-mobile.png` |
-| Persian | `fa-desktop.png` | `fa-tablet.png` | `fa-mobile.png` |
+| Deliverable | English | Persian |
+|---|---|---|
+| Complete desktop homepage | `en-home-desktop.png` | `fa-home-desktop.png` |
+| Complete mobile homepage | `en-home-mobile.png` | `fa-home-mobile.png` |
+| Desktop hero viewport | `en-hero-desktop.png` | `fa-hero-desktop.png` |
+| Mobile hero viewport | `en-hero-mobile.png` | `fa-hero-mobile.png` |
+| Complete desktop expertise section | `en-expertise-desktop.png` | `fa-expertise-desktop.png` |
+| Complete mobile expertise section | `en-expertise-mobile.png` | `fa-expertise-mobile.png` |
+| Expertise viewport, desktop/mobile | `en-expertise-*-viewport.png` | `fa-expertise-*-viewport.png` |
+| Publications, full desktop page and viewport | `en-publications-desktop*.png` | `fa-publications-desktop*.png` |
+| Research, full desktop page and viewport | `en-research-desktop*.png` | `fa-research-desktop*.png` |
 
-An additional `en-desktop-light.png` shows the publication page in light mode. Screenshots were inspected for text wrapping, mesh/monogram presentation, spacing, citations, RTL composition, and page flow. They show only public website content. Native Safari/Firefox and physical-device testing were not performed.
+`en-home-desktop-light.png` and `en-hero-desktop-light.png` show the English homepage and hero in light mode. The screenshot manifest lists every exact filename. Additional regression-suite screenshots include 320px/360px layouts. Desktop/mobile homepages, expertise, mixed-direction publication cards/listings, light mode, and Research layouts were visually inspected for clipping, spacing, hierarchy, and readability. Screenshots contain only public website content. Native Safari/Firefox and physical-device testing were not performed.
 
 ## Accessibility
 
@@ -38,11 +56,11 @@ Lighthouse 12.8.2, local loopback preview, headless Chromium, desktop default co
 | Page | Device profile | Performance | Accessibility | Best practices | SEO | LCP | TBT | CLS |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | English home | Desktop | 100 | 100 | 100 | 100 | 0.5 s | 0 ms | 0 |
-| English home | Mobile | 99 | 100 | 100 | 100 | 2.0 s | 0 ms | 0 |
-| Persian home | Desktop | 100 | 100 | 100 | 100 | 0.4 s | 0 ms | 0.004 |
-| Persian home | Mobile | 99 | 100 | 100 | 100 | 1.8 s | 0 ms | 0.013 |
+| English home | Mobile | 98 | 100 | 100 | 100 | 2.1 s | 0 ms | 0 |
+| Persian home | Desktop | 100 | 100 | 100 | 100 | 0.5 s | 0 ms | 0.003 |
+| Persian home | Mobile | 98 | 100 | 100 | 100 | 2.0 s | 0 ms | 0.005 |
 
-Remaining diagnostics concern static cache lifetimes, document/network latency, and render-blocking CSS. GitHub Pages controls production cache headers; the local server makes no attempt to emulate the CDN. No third-party runtime requests, tracking, or client frameworks are required. Core CSS/JS total approximately 22 KB uncompressed; the locally hosted Persian variable font is approximately 111 KB. No fabricated scores are reported. Raw Lighthouse/axe/browser output remains local and ignored.
+Remaining diagnostics concern static cache lifetimes, document/network latency, and render-blocking CSS. GitHub Pages controls production cache headers; the local server makes no attempt to emulate the CDN. No third-party runtime requests, tracking, or client frameworks are required. Core CSS/JS total approximately 36 KB uncompressed; the locally hosted Persian variable font is approximately 111 KB. Mobile performance measured one point below the initial 99; desktop remained 100. The updated site retains zero measured blocking time and low layout shift. These are local synthetic results, not production guarantees. No fabricated scores are reported. Raw Lighthouse/axe/browser output remains local and ignored.
 
 ## Bibliographic verification
 

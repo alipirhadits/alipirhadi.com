@@ -35,7 +35,7 @@
     "priority": 1,
     "summary": {
       "en": "A leakage-controlled evaluation of sensor-based warehouse forecasts and rule-defined advisory screening.",
-      "fa": "ارزیابی پیش‌بینی‌های حسگرمحور ریزاقلیم انبار و غربالگری توصیه‌ای مبتنی بر قواعد، با کنترل نشت زمانی."
+      "fa": "ارزیابی پیش‌بینی ریزاقلیم انبار با داده‌های چندحسگری و کنترل نشت زمانی؛ همراه با غربالگری شرایط بر پایه قواعد مشخص."
     },
     "verification": {
       "status": "verified",
@@ -82,7 +82,7 @@
     "priority": 2,
     "summary": {
       "en": "Experimental material characterization coupled with validation of a porous-media CFD framework.",
-      "fa": "مشخصه‌یابی تجربی مواد همراه با اعتبارسنجی چارچوب CFD محیط متخلخل."
+      "fa": "مشخصه‌یابی تجربی خواص مواد و اعتبارسنجی یک چارچوب CFD برای محیط متخلخل."
     },
     "verification": {
       "status": "verified",
@@ -120,7 +120,7 @@
     "priority": 3,
     "summary": {
       "en": "A comparison of analytical and finite element approaches to concrete pavement response.",
-      "fa": "مقایسه روش‌های تحلیلی و اجزای محدود در بررسی پاسخ روسازی بتنی."
+      "fa": "مقایسه روش تحلیلی وسترگارد و روش اجزای محدود برای بررسی پاسخ روسازی بتنی."
     },
     "verification": {
       "status": "verified",
@@ -160,7 +160,7 @@
     "priority": 4,
     "summary": {
       "en": "Experimental measurements and CFD comparison of shelled-peanut physical and thermal behavior.",
-      "fa": "اندازه‌گیری تجربی و مقایسه با CFD برای بررسی رفتار فیزیکی و حرارتی بادام‌زمینی بدون پوست."
+      "fa": "مقایسه اندازه‌گیری‌های تجربی و مدل CFD برای بررسی رفتار فیزیکی و حرارتی بادام‌زمینی بدون پوست."
     },
     "verification": {
       "status": "verified",
@@ -454,7 +454,7 @@
     "priority": 20,
     "summary": {
       "en": "Preprint on depth-specific soil water tension forecasting. Not peer reviewed; no published counterpart was verified at review.",
-      "fa": "پیش‌چاپ درباره پیش‌بینی مکش آب خاک در عمق‌های مختلف. داوری نشده است؛ هنگام بررسی، نسخه منتشرشده‌ای تأیید نشد."
+      "fa": "پیش‌چاپی درباره پیش‌بینی مکش آب خاک در عمق‌های مختلف. این اثر داوری نشده و هنگام بررسی، نسخه منتشرشده‌ای از آن تأیید نشده است."
     },
     "verification": {
       "status": "verified",

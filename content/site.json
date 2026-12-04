@@ -3,5 +3,18 @@
   "defaultLanguage": "en",
   "profileImage": null,
   "publicCv": null,
-  "updated": "2026-12-04"
+  "updated": "2026-12-04",
+  "homeResearchAreas": [
+    "cfd",
+    "fem",
+    "experiments",
+    "civil",
+    "transport",
+    "data"
+  ],
+  "homePublicationIds": [
+    "porous-media",
+    "warehouse-forecasting",
+    "pavement-fem"
+  ]
 }

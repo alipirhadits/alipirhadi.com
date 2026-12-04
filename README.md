@@ -6,6 +6,7 @@ A bilingual, dependency-free static portfolio for [alipirhadi.com](https://alipi
 
 - `content/`: profile, education, research, publications, projects, gallery, awards, news, social links, site configuration, and English/Persian UI copy.
 - `scripts/build.mjs`: shared semantic page templates and generation, sitemap, robots, BibTeX, structured data. Uses only Node built-ins, Node 20+.
+- `scripts/home.mjs`: homepage composition and lightweight conceptual engineering SVG symbols. These icons contain no research data.
 - `assets/site.css`: responsive light/dark design, RTL, focus states, print layout, reduced motion.
 - `assets/site.js`: progressively enhanced search/filters/sort, theme, mobile menu, optional media fullscreen.
 - `assets/theme.js`: persisted theme before first paint. Default is dark.
@@ -23,7 +24,17 @@ node scripts/serve.mjs
 
 Open [local preview](http://127.0.0.1:4187). The server binds to loopback only. Set `PORT` to change it. Stop with Ctrl+C. Build and static tests need no package install and perform no network requests. The local preview denies source-content/tooling paths; GitHub Pages serves committed files, so **everything committed must be public-safe**. `robots.txt` is indexing guidance, not an access control.
 
-For browser tests, install Playwright as local development tooling or use the bundled runtime. `node scripts/browser-test.mjs` uses the `playwright` module and its installed Chromium. `CHROME_PATH` may select an existing Chrome executable; `NODE_PATH` can point to bundled packages. `PREVIEW_URL` defaults to the loopback preview. Test desktop 1440×1000, tablet 820×1180, mobile 390×844. Inspect PNGs under `qa/screenshots/` in addition to assertions. Production has no dependency on browser-test tools.
+For browser tests, install Playwright as local development tooling or use the bundled runtime. `node scripts/browser-test.mjs` uses the `playwright` module and its installed Chromium. `CHROME_PATH` may select an existing Chrome executable; `NODE_PATH` can point to bundled packages. `PREVIEW_URL` defaults to the loopback preview. Test desktop 1440×1000, tablet 820×1180, and mobile 390×844, 360×800, 320×740. Inspect PNGs under `qa/screenshots/` in addition to assertions. Production has no dependency on browser-test tools.
+
+`node scripts/screenshots.mjs` captures full English/Persian homepages, desktop/mobile hero viewports, complete expertise sections and expertise viewports, English light-mode homepage, and English/Persian publications/research pages. The manifest records exact dimensions. Images are captured at native device scale 1 with no resizing, and motion is reduced for stable captures. Screenshots stay local and ignored; the working preview never uploads them to another hosting service.
+
+## Homepage identity and content selection
+
+The official English name is the primary heading in both languages. The professional subtitle, specializations, and secondary brand statement are translation fields. The photograph remains controlled by the single `profileImage` entry.
+
+In `content/site.json`, `homeResearchAreas` orders six existing research IDs and `homePublicationIds` selects the three homepage cards. These reuse verified publication metadata; the five first-author records remain on the Publications page and web CV. Changing the homepage selection does not change authorship or publication verification. Cards never feature collaborative work, even if an unsuitable ID is configured.
+
+The homepage omits the former repeated publication timeline. Its optional milestones section uses only approved `content/news.json` entries; the Awards page retains the automatically generated publication timeline. Do not manually add a duplicate publication announcement to homepage news without an editorial reason.
 
 ## Deployment and review
 
@@ -43,9 +54,9 @@ BibTeX is generated per verified record with author metadata under `assets/publi
 
 ## Projects and scientific media
 
-Copy `content/templates/project.json` into `content/projects.json`. Fill all relevant bilingual fields, evidence, the specific documented role, verified results, related publication IDs, approved media, and an optional public repository. Both `approved: true` and `confidentiality: "public"` are required to display. Empty projects stay clean, with a link to published work. Categories do not establish expertise. Never automatically import other repositories.
+Copy `content/templates/project.json` into `content/projects.json`. Fill all relevant bilingual fields, evidence, the specific documented role, verified results, related publication IDs, approved media, and an optional public repository. Both `approved: true` and `confidentiality: "public"` are required to display. Set `featured: true` to also include it on the homepage (up to three cards). Empty homepage project sections are omitted entirely. The Projects page stays clean, with a link to published work. Categories do not establish expertise. Never automatically import other repositories.
 
-For gallery items, copy `content/templates/media.json` into `content/gallery.json`. Upload only an approved public image to `assets/images/figures/` or a project image to `assets/images/projects/`. Use compressed WebP/PNG/JPEG, descriptive bilingual alt text, source dimensions, a scientific description, and evidence. Set approval only after review. Images are lazy-loaded. GIFs use `type: "image"`; prefer a controlled MP4 for large animations and provide a static alternative for motion-sensitive readers.
+For gallery items, copy `content/templates/media.json` into `content/gallery.json`. Upload only an approved public image to `assets/images/figures/` or a project image to `assets/images/projects/`. Use compressed WebP/PNG/JPEG, descriptive bilingual alt text, source dimensions, a scientific description, and evidence. Set approval only after review. Set `featured: true` to include approved media on the homepage (up to three items); no empty media section or broken thumbnail is shown when there are none. Images are lazy-loaded. GIFs use `type: "image"`; prefer a controlled MP4 for large animations and provide a static alternative for motion-sensitive readers.
 
 For video, use `type: "video"`, an MP4 under `assets/videos/`, an optional compressed `thumbnail`, and a WebVTT `captions` path when speech is present. Controls, responsive sizing, `preload="none"`, and optional fullscreen are built in. Supply descriptive captions in the relevant language; add separate media records for language-specific caption tracks when needed. No original research media are included. The homepage mesh is explicitly decorative and contains no simulation values.
 

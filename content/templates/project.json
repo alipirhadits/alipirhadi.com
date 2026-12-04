@@ -1,17 +1,42 @@
 {
   "id": "approved-project-id",
-  "title": {"en": "", "fa": ""},
-  "category": {"en": "", "fa": ""},
-  "summary": {"en": "", "fa": ""},
-  "challenge": {"en": "", "fa": ""},
-  "methodology": {"en": "", "fa": ""},
-  "tools": {"en": "", "fa": ""},
-  "role": {"en": "", "fa": ""},
-  "results": {"en": "", "fa": ""},
+  "title": {
+    "en": "",
+    "fa": ""
+  },
+  "category": {
+    "en": "",
+    "fa": ""
+  },
+  "summary": {
+    "en": "",
+    "fa": ""
+  },
+  "challenge": {
+    "en": "",
+    "fa": ""
+  },
+  "methodology": {
+    "en": "",
+    "fa": ""
+  },
+  "tools": {
+    "en": "",
+    "fa": ""
+  },
+  "role": {
+    "en": "",
+    "fa": ""
+  },
+  "results": {
+    "en": "",
+    "fa": ""
+  },
   "media": [],
   "relatedPublications": [],
   "repository": null,
   "evidence": [],
   "confidentiality": "private",
-  "approved": false
+  "approved": false,
+  "featured": false
 }

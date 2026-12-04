@@ -5,10 +5,20 @@
   "thumbnail": null,
   "width": 1200,
   "height": 800,
-  "title": {"en": "", "fa": ""},
-  "description": {"en": "", "fa": ""},
-  "alt": {"en": "", "fa": ""},
+  "title": {
+    "en": "",
+    "fa": ""
+  },
+  "description": {
+    "en": "",
+    "fa": ""
+  },
+  "alt": {
+    "en": "",
+    "fa": ""
+  },
   "captions": null,
   "evidence": null,
-  "approved": false
+  "approved": false,
+  "featured": false
 }
