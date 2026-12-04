@@ -1,0 +1,5 @@
+// Regenerate the locally authored identity card. This contains no research results.
+import fs from 'node:fs/promises';import {createRequire} from 'node:module';
+const require=createRequire(import.meta.url),sharp=require('sharp');
+const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630"><rect width="1200" height="630" fill="#0c1620"/><path d="M60 70H1140M60 560H1140" stroke="#293c4a"/><text x="70" y="230" fill="#edf2f4" font-size="140" font-family="Arial">AP<tspan fill="#78dcd5">.</tspan></text><text x="75" y="335" fill="#edf2f4" font-size="48" font-family="Arial">Ali Pirhadi Tavandashti</text><text x="75" y="400" fill="#78dcd5" font-size="26" font-family="Arial">Computational Engineering &amp; Research</text><text x="75" y="472" fill="#a6b5c0" font-size="22" font-family="Arial">Physics. Evidence. Engineering.</text><text x="75" y="535" fill="#a6b5c0" font-size="18" font-family="Arial">alipirhadi.com</text></svg>`;
+await fs.mkdir('assets/images',{recursive:true});await sharp(Buffer.from(svg)).png().toFile('assets/images/social-preview.png');console.log('Social preview generated.');

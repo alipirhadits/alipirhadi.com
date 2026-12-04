@@ -1,0 +1,21 @@
+# Maintenance contract
+
+This repository is a public bilingual engineering portfolio. Read README.md and qa/REPORT.md before editing.
+
+- Keep English at `/` as the default and Persian at `/fa/`, with `lang`, `dir`, canonical, and reciprocal hreflang tags. Change substantive English and Persian copy together in `content/en.json`, `content/fa.json`, and bilingual content fields.
+- Preserve `CNAME` byte for byte, GitHub Pages deployment from `main` root, and `.nojekyll`. Do not change DNS, hosting, deployment source, or access settings. Work on a development branch and prepare a PR; owner reviews before merging.
+- Edit structured content, not generated HTML. Run `node scripts/build.mjs` and commit generated root pages alongside sources. Do not introduce a server runtime or paid dependency.
+- Prioritize verified first-author work. Keep collaborative agricultural publications secondary and out of homepage features. Authorship position alone does not prove an individual contribution. Do not infer research leadership or skills from co-authorship.
+- Verify author lists, dates, venues, DOIs, credentials, and scientific claims. Put incomplete records in `content/verification-queue.json`. Do not fabricate missing fields. The unresolved record titled only “Smart Agricultural Technology” must remain excluded from counts and public listings.
+- Protect confidentiality: never add private source CVs, manuscripts, datasets, warehouse geometry, sensor locations, UDFs, model parameters, hypotheses, credentials, home addresses, phone numbers, or unapproved email. A public paper does not authorize copying its underlying data, figures, or software.
+- The source CV is a content reference, not an approved public download. Enable `publicCv` only after explicit owner approval of the exact public PDF. Keep `profileImage` null until an owner-approved photograph is available. Never generate a portrait.
+- Projects require explicit public approval, `confidentiality: "public"`, and evidence for roles/results. Gallery assets require approval, bilingual captions/alt text, and provenance. Decorative mesh must remain labeled as decorative, with no scientific values or result claims.
+- Preserve the navy/graphite/cyan identity, both themes, accessible focus states, keyboard menu, reduced-motion behavior, and RTL layout. Avoid unnecessary dependencies and preserve working controls.
+- Run `node scripts/check.mjs` after regeneration. Run `scripts/browser-test.mjs` for layout/behavior changes. Inspect rendered screenshots in both languages and themes. Run an accessibility audit, review all staged files for sensitive content, and report tests that were unavailable honestly.
+
+Safe examples:
+
+1. Add a publication to `content/publications.json` only after verifying a primary record; include the full authors, provenance, category, and EN/FA summaries. Feature only first-author records. Build and test.
+2. Add an approved public project using `content/templates/project.json`; provide bilingual text and evidence links, then set approval/public flags. Do not auto-import GitHub repositories.
+3. Add an approved visualization to `assets/images/figures/` or `assets/videos/`, populate `content/gallery.json` from its template, and test media playback/keyboard access. Never use a private research folder as an asset source.
+4. Update an award in `content/awards.json` with verified dates/rank only. Unknown values stay null; never convert ASABE recognition into an invented placement.

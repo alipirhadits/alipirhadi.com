@@ -1,0 +1,79 @@
+[
+  {
+    "id": "cfd",
+    "title": {
+      "en": "Computational Fluid Dynamics",
+      "fa": "دینامیک سیالات محاسباتی"
+    },
+    "summary": {
+      "en": "Physics-based models of airflow and coupled transport, grounded in experimental measurements.",
+      "fa": "مدل‌سازی مبتنی بر فیزیکِ جریان هوا و پدیده‌های انتقال، با تکیه بر اندازه‌گیری‌های تجربی."
+    }
+  },
+  {
+    "id": "transport",
+    "title": {
+      "en": "Heat & Mass Transfer",
+      "fa": "انتقال حرارت و جرم"
+    },
+    "summary": {
+      "en": "Moisture-dependent material inputs and porous-media representations for ventilated storage.",
+      "fa": "بررسی انتقال حرارت و رطوبت در محیط‌های متخلخل و تعیین خواص وابسته به رطوبت برای مدل‌سازی سامانه‌های دارای تهویه."
+    }
+  },
+  {
+    "id": "experiments",
+    "title": {
+      "en": "Experimental Research & Model Validation",
+      "fa": "پژوهش تجربی و اعتبارسنجی مدل"
+    },
+    "summary": {
+      "en": "Material characterization, environmental sensing, and comparison of simulations with measured behavior.",
+      "fa": "مشخصه‌یابی خواص مواد، پایش محیطی و سنجش دقت مدل‌ها در مقایسه با اندازه‌گیری‌های واقعی."
+    }
+  },
+  {
+    "id": "fem",
+    "title": {
+      "en": "Finite Element Analysis",
+      "fa": "تحلیل اجزای محدود"
+    },
+    "summary": {
+      "en": "Finite element and analytical approaches to concrete pavement stress and deformation.",
+      "fa": "بررسی تنش و تغییرشکل روسازی بتنی با روش‌های اجزای محدود و تحلیل‌های کلاسیک."
+    }
+  },
+  {
+    "id": "civil",
+    "title": {
+      "en": "Civil & Pavement Engineering",
+      "fa": "مهندسی عمران و روسازی"
+    },
+    "summary": {
+      "en": "Pavement mechanics, asphalt materials, and engineering analysis across civil infrastructure.",
+      "fa": "تحلیل مکانیکی روسازی، بررسی مصالح آسفالتی و ارزیابی رفتار زیرساخت‌های عمرانی."
+    }
+  },
+  {
+    "id": "data",
+    "title": {
+      "en": "Engineering Data Science & Predictive Modeling",
+      "fa": "علم داده و مدل‌سازی پیش‌بینانه در مهندسی"
+    },
+    "summary": {
+      "en": "Multi-sensor analysis, predictive modeling, and forecasting with careful temporal evaluation.",
+      "fa": "تحلیل داده‌های چندحسگری و توسعه مدل‌های پیش‌بینی با ارزیابی زمانی دقیق و کنترل نشت اطلاعات."
+    }
+  },
+  {
+    "id": "postharvest",
+    "title": {
+      "en": "Agricultural & Postharvest Engineering",
+      "fa": "مهندسی کشاورزی و پس از برداشت"
+    },
+    "summary": {
+      "en": "An application domain for validated airflow, heat, moisture, and storage microclimate research.",
+      "fa": "کاربرد مدل‌سازی و آزمایش در بررسی جریان هوا، انتقال حرارت و رطوبت و شرایط محیطی انبار محصولات کشاورزی."
+    }
+  }
+]

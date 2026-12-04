@@ -1,2 +1,92 @@
-# alipirhadi.com
-Personal academic and engineering portfolio
+# Ali Pirhadi Tavandashti — engineering & research
+
+A bilingual, dependency-free static portfolio for [alipirhadi.com](https://alipirhadi.com). English is the default; Persian lives at `/fa/`. Generated HTML is committed at the repository root for the existing GitHub Pages **main / root** publishing configuration. No server runtime, account service, analytics, database, or paid hosting is required.
+
+## Architecture
+
+- `content/`: profile, education, research, publications, projects, gallery, awards, news, social links, site configuration, and English/Persian UI copy.
+- `scripts/build.mjs`: shared semantic page templates and generation, sitemap, robots, BibTeX, structured data. Uses only Node built-ins, Node 20+.
+- `scripts/home.mjs`: homepage composition and lightweight conceptual engineering SVG symbols. These icons contain no research data.
+- `assets/site.css`: responsive light/dark design, RTL, focus states, print layout, reduced motion.
+- `assets/site.js`: progressively enhanced search/filters/sort, theme, mobile menu, optional media fullscreen.
+- `assets/theme.js`: persisted theme before first paint. Default is dark.
+- Root `index.html`, section directories, and `fa/`: generated pages; content remains readable without JavaScript.
+- `content/verification-queue.json`: incomplete bibliographic records, excluded from rendered pages and totals. This is public metadata only, never a place for confidential notes.
+- `qa/REPORT.md`: measured checks and limitations. Screenshots and machine results are local ignored files; do not commit them without reviewing all pixels for private material.
+
+## Build, preview, and checks
+
+```sh
+node scripts/build.mjs
+node scripts/check.mjs
+node scripts/serve.mjs
+```
+
+Open [local preview](http://127.0.0.1:4187). The server binds to loopback only. Set `PORT` to change it. Stop with Ctrl+C. Build and static tests need no package install and perform no network requests. The local preview denies source-content/tooling paths; GitHub Pages serves committed files, so **everything committed must be public-safe**. `robots.txt` is indexing guidance, not an access control.
+
+For browser tests, install Playwright as local development tooling or use the bundled runtime. `node scripts/browser-test.mjs` uses the `playwright` module and its installed Chromium. `CHROME_PATH` may select an existing Chrome executable; `NODE_PATH` can point to bundled packages. `PREVIEW_URL` defaults to the loopback preview. Test desktop 1440×1000, tablet 820×1180, and mobile 390×844, 360×800, 320×740. Inspect PNGs under `qa/screenshots/` in addition to assertions. Production has no dependency on browser-test tools.
+
+`node scripts/screenshots.mjs` captures full English/Persian homepages, desktop/mobile hero viewports, complete expertise sections and expertise viewports, English light-mode homepage, and English/Persian publications/research pages. The manifest records exact dimensions. Images are captured at native device scale 1 with no resizing, and motion is reduced for stable captures. Screenshots stay local and ignored; the working preview never uploads them to another hosting service.
+
+## Homepage identity and content selection
+
+The official English name is the primary heading in both languages. The professional subtitle, specializations, and secondary brand statement are translation fields. The photograph remains controlled by the single `profileImage` entry.
+
+In `content/site.json`, `homeResearchAreas` orders six existing research IDs and `homePublicationIds` selects the three homepage cards. These reuse verified publication metadata; the five first-author records remain on the Publications page and web CV. Changing the homepage selection does not change authorship or publication verification. Cards never feature collaborative work, even if an unsuitable ID is configured.
+
+The homepage omits the former repeated publication timeline. Its optional milestones section uses only approved `content/news.json` entries; the Awards page retains the automatically generated publication timeline. Do not manually add a duplicate publication announcement to homepage news without an editorial reason.
+
+## Deployment and review
+
+Work on `feature/initial-bilingual-portfolio` or a new dedicated branch. Regenerate, test, inspect the diff, and open a PR against `main`. Do not merge until the owner has reviewed the local preview and public content. GitHub Pages publishes when the approved PR is merged into `main`; build output is already in the root. Preserve `CNAME` (`alipirhadi.com`) and `.nojekyll`. Do not change DNS, domain verification, Pages settings, or HTTPS settings as part of ordinary updates.
+
+To recover a broken deployment, revert the faulty merge in a new reviewed PR, rebuild if source content changed, test, and merge the revert. Check GitHub Pages deployment status and domain/HTTPS status in GitHub. Do not delete the CNAME or change DNS to repair application code. No live deployment or indexing is claimed by this implementation.
+
+## Publication updates
+
+Edit only `content/publications.json`, then build. Copy an existing record and use a unique stable `id`. Required fields include title, full authors, year, journal/venue, type, authorship (`first` or `collaborative`), category (`first`, `civil`, `agriculture`, `conference`, `preprint`), keywords, display priority, bilingual summary, and verification source/status/date. Volume, issue, pages/article number, DOI, publisher/Scholar URLs, media, featured flag, and precise publication date are supported. Omit unknown values or set them null.
+
+Verify against the publisher, institutional repository, or Crossref. `node scripts/verify-dois.mjs` is an optional network maintenance helper; it queries the content inventory and only writes ignored `.local/doi-checks.json`, never overwrites content. Review rate-limit failures separately. Never scrape Scholar. Use Scholar links for live citation metrics; no counts or h-index are stored.
+
+Only `verification.status: "verified"` records render or count. Counts, filters, homepage selections, and timelines derive from that subset. Keep `featured: true` for verified first-author works only. Do not infer the owner's specific role from author order. First-author conference proceedings may appear in the first-author section with their conference-paper label; filtering by type finds them without duplicating records. Empty conference categories remain accessible. Search covers title, authors, venue, and keywords; filters combine; sorting applies within authorship groups to retain their hierarchy. Preprints are labeled and counted separately by type, and must be reconciled with a published counterpart before adding it.
+
+BibTeX is generated per verified record with author metadata under `assets/publications/`. Article numbers use `eid`; pages use `pages`. Export does not invent final pagination for online-first papers. Keep original titles, author spellings, venues, and identifiers in both languages. The owner name is emphasized in citations without altering it. Before promoting a queued record, confirm complete authorship and published-paper versus presentation classification.
+
+## Projects and scientific media
+
+Copy `content/templates/project.json` into `content/projects.json`. Fill all relevant bilingual fields, evidence, the specific documented role, verified results, related publication IDs, approved media, and an optional public repository. Both `approved: true` and `confidentiality: "public"` are required to display. Set `featured: true` to also include it on the homepage (up to three cards). Empty homepage project sections are omitted entirely. The Projects page stays clean, with a link to published work. Categories do not establish expertise. Never automatically import other repositories.
+
+For gallery items, copy `content/templates/media.json` into `content/gallery.json`. Upload only an approved public image to `assets/images/figures/` or a project image to `assets/images/projects/`. Use compressed WebP/PNG/JPEG, descriptive bilingual alt text, source dimensions, a scientific description, and evidence. Set approval only after review. Set `featured: true` to include approved media on the homepage (up to three items); no empty media section or broken thumbnail is shown when there are none. Images are lazy-loaded. GIFs use `type: "image"`; prefer a controlled MP4 for large animations and provide a static alternative for motion-sensitive readers.
+
+For video, use `type: "video"`, an MP4 under `assets/videos/`, an optional compressed `thumbnail`, and a WebVTT `captions` path when speech is present. Controls, responsive sizing, `preload="none"`, and optional fullscreen are built in. Supply descriptive captions in the relevant language; add separate media records for language-specific caption tracks when needed. No original research media are included. The homepage mesh is explicitly decorative and contains no simulation values.
+
+## Photograph and public CV
+
+Upload an approved photograph to `assets/images/profile/`, then change **one** entry, `profileImage`, in `content/site.json`, to its root-relative URL. Rebuild. The fixed portrait aspect ratio preserves the composition; crop/optimize the image beforehand. The AP monogram is the finished default, not an artificial portrait.
+
+The supplied CV was used only as a source; it is not in the repository. To enable a download, first obtain explicit approval of a sanitized public PDF, put that exact file under `assets/downloads/`, and set `publicCv` in `content/site.json`. The test's private-document-format guard deliberately rejects PDFs by default: update its allowlist to the exact reviewed public path in the same PR. Never broadly allow all PDFs. Web CV information lives in profile/education/publications/awards content; no source document needs publishing.
+
+## Awards, news, education, and translations
+
+- Awards: add to `content/awards.json`, with EN/FA title, organization, location, evidence/source, approval, and only known dates/ranks. ASABE rank and year are unspecified and remain null.
+- News: add `{ "id": "unique", "date": "YYYY-MM-DD", "title": {"en": "...", "fa": "..."}, "url": "https://...", "approved": true }` to `content/news.json`. Verified featured-publication dates already populate the timeline. Preserve date precision: do not invent a day for a month-only record.
+- Education: edit `content/education.json`. Dates are intentionally omitted where the source gave none. Profile, doctoral experience, and skills live in `content/profile.json`.
+- Translation: UI copy lives in `content/en.json` and `content/fa.json`; substantive content uses `{ "en": "...", "fa": "..." }`. Keep key parity. Retain the official English name until the owner confirms Persian spelling. Use natural Persian, RTL logical CSS, and LTR islands for original citations/DOIs.
+- Contact: LinkedIn only until the owner explicitly approves a public email. Social links live in `content/social.json`.
+
+## SEO, fonts, and review
+
+Titles/descriptions, canonical/hreflang, Person data, justified scholarly data, sitemap, robots, AP favicon, custom bilingual error pages, and social metadata are generated centrally. `assets/images/social-preview.png` is an authored identity card; regenerate with `scripts/social-preview.mjs` when a local `sharp` module is available. No search verification codes are invented. Register Search Console separately using the owner's account if desired.
+
+Vazirmatn is locally hosted under `assets/fonts/`, licensed under the SIL Open Font License included there. English uses the system Arial/Helvetica stack; no tracking font request occurs. Upstream: [Vazirmatn](https://github.com/rastikerdar/vazirmatn).
+
+Optional audits use isolated development packages: create a private `.local/qa/package.json` and install `lighthouse@12.8.2` and `@axe-core/playwright@4.10.2` there with npm or pnpm. Run `node scripts/audit.mjs` and `node scripts/performance.mjs` with the preview running and a usable Chrome path. `node scripts/check-external.mjs` performs HEAD requests to public links, skipping Scholar; bot restrictions are inconclusive, not broken-link proof. Raw audit results stay ignored; summarize actual measurements in `qa/REPORT.md`.
+
+Before a release: build, run static/browser checks, inspect EN/FA desktop/mobile and both themes, verify external URLs where accessible, review accessibility, inspect every staged file for confidential content, and compare `CNAME` to `main`. Do not stage the surrounding workspace or private research folders. See AGENTS.md for the permanent rules. Optional assets: owner-approved photograph, public CV PDF, scientific media and captions, approved project case studies, confirmed Persian name spelling, and more complete conference/older-paper metadata.
+
+Example Codex requests:
+
+- “Verify this DOI, add it to the correct authorship group with a natural Persian summary, rebuild, and test without deploying.”
+- “Add this approved photo and update only the profileImage configuration, then inspect both language homepages.”
+- “Add this public visualization with bilingual captions and source provenance; do not read private research folders.”
+- “Update this award using the attached public certificate; retain null for unknown fields and prepare a review PR.”

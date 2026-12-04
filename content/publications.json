@@ -1,0 +1,505 @@
+[
+  {
+    "id": "warehouse-forecasting",
+    "title": "Temporal-Leakage-Controlled Multi-Sensor Forecasting and Advisory Screening for Peanut Warehouse Microclimates",
+    "authors": [
+      "Ali Pirhadi Tavandashti",
+      "Hasan Mirzakhaninafchi",
+      "Eliza Banu",
+      "Christopher L. Butts",
+      "Cristiane Pilon",
+      "Peter C. Ngimbwa",
+      "Denis O. Kiobia",
+      "Deus F. Kandamali",
+      "Wesley M. Porter",
+      "Glen C. Rains"
+    ],
+    "year": 2026,
+    "journal": "AgriEngineering",
+    "volume": "8",
+    "issue": "11",
+    "pages": null,
+    "article": "473",
+    "doi": "10.3390/agriengineering8110473",
+    "publisherUrl": "https://doi.org/10.3390/agriengineering8110473",
+    "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ElpbFxYAAAAJ&citation_for_view=ElpbFxYAAAAJ:YOwf2qJgpHMC",
+    "type": "journal-article",
+    "authorship": "first",
+    "category": "first",
+    "keywords": [
+      "data",
+      "postharvest",
+      "forecasting"
+    ],
+    "featured": true,
+    "priority": 1,
+    "summary": {
+      "en": "A leakage-controlled evaluation of sensor-based warehouse forecasts and rule-defined advisory screening.",
+      "fa": "ارزیابی پیش‌بینی ریزاقلیم انبار با داده‌های چندحسگری و کنترل نشت زمانی؛ همراه با غربالگری شرایط بر پایه قواعد مشخص."
+    },
+    "verification": {
+      "status": "verified",
+      "source": "https://api.crossref.org/works/10.3390/agriengineering8110473",
+      "checked": "2026-12-04"
+    },
+    "date": "2026-11-04",
+    "media": null,
+    "authorPosition": 1
+  },
+  {
+    "id": "porous-media",
+    "title": "Moisture-dependent constitutive inputs for ventilated in-shell peanut storage: Experimental characterization and porous-media CFD validation",
+    "authors": [
+      "Ali Pirhadi Tavandashti",
+      "Eliza Banu",
+      "K.C. Das",
+      "Cristiane Pilon",
+      "Hasan Mirzakhaninafchi",
+      "Sara Maktabi",
+      "Denis Olgen Kiobia",
+      "Deus F. Kandamali",
+      "Glen C. Rains"
+    ],
+    "year": 2026,
+    "journal": "Journal of Stored Products Research",
+    "volume": "119",
+    "issue": null,
+    "pages": null,
+    "article": "103131",
+    "doi": "10.1016/j.jspr.2026.103131",
+    "publisherUrl": "https://doi.org/10.1016/j.jspr.2026.103131",
+    "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ElpbFxYAAAAJ&citation_for_view=ElpbFxYAAAAJ:5nxA0vEk-isC",
+    "type": "journal-article",
+    "authorship": "first",
+    "category": "first",
+    "keywords": [
+      "cfd",
+      "transport",
+      "experiments",
+      "postharvest"
+    ],
+    "featured": true,
+    "priority": 2,
+    "summary": {
+      "en": "Experimental material characterization coupled with validation of a porous-media CFD framework.",
+      "fa": "مشخصه‌یابی تجربی خواص مواد و اعتبارسنجی یک چارچوب CFD برای محیط متخلخل."
+    },
+    "verification": {
+      "status": "verified",
+      "source": "https://api.crossref.org/works/10.1016/j.jspr.2026.103131",
+      "checked": "2026-12-04"
+    },
+    "date": "2026-09",
+    "media": null,
+    "authorPosition": 1
+  },
+  {
+    "id": "pavement-fem",
+    "title": "Effect of Slab Thickness and Subgrade Modulus on Stress Distribution in Concrete Pavements: A Comparative Study Using Westergaard and Finite Element Methods",
+    "authors": [
+      "Ali Pirhadi Tavandashti",
+      "Mehrdad Mirshekarian Babaki"
+    ],
+    "year": 2026,
+    "journal": "International Journal of Pavement Research and Technology",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "article": null,
+    "doi": "10.1007/s42947-026-00895-3",
+    "publisherUrl": "https://link.springer.com/article/10.1007/s42947-026-00895-3",
+    "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ElpbFxYAAAAJ&citation_for_view=ElpbFxYAAAAJ:kNdYIx-mwKoC",
+    "type": "journal-article",
+    "authorship": "first",
+    "category": "first",
+    "keywords": [
+      "fem",
+      "civil"
+    ],
+    "featured": true,
+    "priority": 3,
+    "summary": {
+      "en": "A comparison of analytical and finite element approaches to concrete pavement response.",
+      "fa": "مقایسه روش تحلیلی وسترگارد و روش اجزای محدود برای بررسی پاسخ روسازی بتنی."
+    },
+    "verification": {
+      "status": "verified",
+      "source": "https://api.crossref.org/works/10.1007/s42947-026-00895-3",
+      "checked": "2026-12-04"
+    },
+    "date": "2026-08-25",
+    "media": null,
+    "authorPosition": 1
+  },
+  {
+    "id": "shelled-peanuts",
+    "title": "CFD Modeling Approach to Estimate and Validate Physical and Thermal Properties of Shelled Peanuts for Simulating Storage Conditions",
+    "authors": [
+      "Ali Pirhadi Tavandashti",
+      "Eliza Banu",
+      "Glen C. Rains"
+    ],
+    "year": 2025,
+    "journal": "IFAC-PapersOnLine",
+    "volume": "59",
+    "issue": "23",
+    "pages": "198–203",
+    "article": null,
+    "doi": "10.1016/j.ifacol.2025.11.786",
+    "publisherUrl": "https://www.sciencedirect.com/science/article/pii/S2405896325024851",
+    "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ElpbFxYAAAAJ&citation_for_view=ElpbFxYAAAAJ:Se3iqnhoufwC",
+    "type": "conference-paper",
+    "authorship": "first",
+    "category": "first",
+    "keywords": [
+      "cfd",
+      "transport",
+      "experiments"
+    ],
+    "featured": true,
+    "priority": 4,
+    "summary": {
+      "en": "Experimental measurements and CFD comparison of shelled-peanut physical and thermal behavior.",
+      "fa": "مقایسه اندازه‌گیری‌های تجربی و مدل CFD برای بررسی رفتار فیزیکی و حرارتی بادام‌زمینی بدون پوست."
+    },
+    "verification": {
+      "status": "verified",
+      "source": "https://api.crossref.org/works/10.1016/j.ifacol.2025.11.786",
+      "checked": "2026-12-04"
+    },
+    "date": null,
+    "media": null,
+    "verified": true,
+    "source": "https://www.sciencedirect.com/science/article/pii/S2405896325024851",
+    "authorPosition": 1
+  },
+  {
+    "id": "asphalt-rheology",
+    "title": "Rheological Behaviour and Rutting Resistance of Asphalt Modified with SBS and Nano-silica",
+    "authors": [
+      "Ali Pirhadi Tavandashti",
+      "Mehrdad Mirshekarian Babaki"
+    ],
+    "year": 2024,
+    "journal": "Journal of Smart Science and Technology",
+    "volume": "4",
+    "issue": "2",
+    "pages": "1–15",
+    "article": null,
+    "doi": "10.24191/jsst.v4i2.85",
+    "publisherUrl": "https://ir.uitm.edu.my/id/eprint/105136/",
+    "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ElpbFxYAAAAJ&citation_for_view=ElpbFxYAAAAJ:UeHWp8X0CEIC",
+    "type": "journal-article",
+    "authorship": "first",
+    "category": "first",
+    "keywords": [
+      "civil"
+    ],
+    "featured": true,
+    "priority": 5,
+    "summary": {
+      "en": "A first-author publication on SBS and nano-silica modification of asphalt binders.",
+      "fa": "مقاله نویسنده اول درباره اصلاح قیر با SBS و نانوسیلیکا."
+    },
+    "verification": {
+      "status": "verified",
+      "source": "https://api.crossref.org/works/10.24191/jsst.v4i2.85",
+      "checked": "2026-12-04"
+    },
+    "date": "2024-09-30",
+    "media": null,
+    "verified": true,
+    "source": "https://ir.uitm.edu.my/id/eprint/105136/1/105136.pdf",
+    "authorPosition": 1
+  },
+  {
+    "id": "foamed-asphalt",
+    "title": "Modeling of Mechanical Properties of Recycled Foamed Asphalt Mix by Nonlinear Regression and Artificial Neural Network and Ranking of Different Designs Using TOPSIS Method",
+    "authors": [
+      "Mehrdad Mirshekarian Babaki",
+      "Ali Pirhadi Tavandashti"
+    ],
+    "year": 2025,
+    "journal": "TecnoLógicas",
+    "volume": "28",
+    "issue": "62",
+    "pages": null,
+    "article": "e3154",
+    "doi": "10.22430/22565337.3154",
+    "publisherUrl": "https://revistas.itm.edu.co/index.php/tecnologicas/article/view/3154",
+    "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ElpbFxYAAAAJ&citation_for_view=ElpbFxYAAAAJ:W7OEmFMy1HYC",
+    "type": "journal-article",
+    "authorship": "collaborative",
+    "category": "civil",
+    "keywords": [
+      "civil",
+      "data"
+    ],
+    "featured": false,
+    "priority": 6,
+    "summary": {
+      "en": "Collaborative work on material-property prediction and multi-criteria assessment of recycled asphalt mixtures.",
+      "fa": "پژوهش مشترک درباره پیش‌بینی خواص مصالح و ارزیابی چندمعیاره مخلوط‌های آسفالتی بازیافتی."
+    },
+    "verification": {
+      "status": "verified",
+      "source": "https://api.crossref.org/works/10.22430/22565337.3154",
+      "checked": "2026-12-04"
+    },
+    "date": "2025-03-05",
+    "media": null,
+    "authorPosition": 2
+  },
+  {
+    "id": "hybrid-lstm",
+    "title": "Hybrid LSTM Method for Multistep Soil Moisture Prediction Using Historical Soil Moisture and Weather Data",
+    "authors": [
+      "Deus F. Kandamali",
+      "Erin Porter",
+      "Wesley M. Porter",
+      "Alex McLemore",
+      "Denis O. Kiobia",
+      "Ali P. Tavandashti",
+      "Glen C. Rains"
+    ],
+    "year": 2025,
+    "journal": "AgriEngineering",
+    "volume": "7",
+    "issue": "8",
+    "pages": null,
+    "article": "260",
+    "doi": "10.3390/agriengineering7080260",
+    "publisherUrl": "https://www.mdpi.com/2624-7402/7/8/260",
+    "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ElpbFxYAAAAJ&citation_for_view=ElpbFxYAAAAJ:roLk4NBRz8UC",
+    "type": "journal-article",
+    "authorship": "collaborative",
+    "category": "agriculture",
+    "keywords": [
+      "data"
+    ],
+    "featured": false,
+    "priority": 7,
+    "summary": {
+      "en": "Collaborative publication on multi-step soil-moisture forecasting.",
+      "fa": "مقاله مشترک درباره پیش‌بینی چندگامی رطوبت خاک."
+    },
+    "verification": {
+      "status": "verified",
+      "source": "https://api.crossref.org/works/10.3390/agriengineering7080260",
+      "checked": "2026-12-04"
+    },
+    "date": "2025-08-12",
+    "media": null,
+    "authorPosition": 6
+  },
+  {
+    "id": "agrijetsonbench",
+    "title": "AgriJetsonBench: External-power-referenced TensorRT benchmarking of agricultural vision models on Jetson edge platforms",
+    "authors": [
+      "Hasan Jahanifar",
+      "Hasan Mirzakhaninafchi",
+      "Wesley M. Porter",
+      "Abolfazl Najar",
+      "Ali Pirhadi Tavandashti",
+      "Glen C. Rains"
+    ],
+    "year": 2026,
+    "journal": "Smart Agricultural Technology",
+    "volume": "15",
+    "issue": null,
+    "pages": null,
+    "article": "102756",
+    "doi": "10.1016/j.atech.2026.102756",
+    "publisherUrl": "https://doi.org/10.1016/j.atech.2026.102756",
+    "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ElpbFxYAAAAJ&citation_for_view=ElpbFxYAAAAJ:_kc_bZDykSQC",
+    "type": "journal-article",
+    "authorship": "collaborative",
+    "category": "agriculture",
+    "keywords": [],
+    "featured": false,
+    "priority": 8,
+    "summary": {
+      "en": "Collaborative publication on laboratory benchmarking of agricultural vision models.",
+      "fa": "مقاله مشترک درباره سنجش آزمایشگاهی عملکرد مدل‌های بینایی در کشاورزی."
+    },
+    "verification": {
+      "status": "verified",
+      "source": "https://api.crossref.org/works/10.1016/j.atech.2026.102756",
+      "checked": "2026-12-04"
+    },
+    "date": null,
+    "media": null,
+    "verified": false,
+    "authorPosition": 5
+  },
+  {
+    "id": "irrigation-alerts",
+    "title": "Decision-oriented root-zone soil water tension forecasting and calibrated threshold-exceedance alerting for smart irrigation in peanut production",
+    "authors": [
+      "Hasan Mirzakhaninafchi",
+      "Wesley Porter",
+      "Glen Rains",
+      "Hannah Taunton",
+      "Sarah Thompson",
+      "Ali Tavandashti",
+      "Austin Warren",
+      "Brendan Wood",
+      "Deus Kandamali",
+      "Amilcar Vargas",
+      "Erin Porter",
+      "Abir Mohammad Hadi"
+    ],
+    "year": 2026,
+    "journal": "Smart Agricultural Technology",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "article": "102584",
+    "doi": "10.1016/j.atech.2026.102584",
+    "publisherUrl": "https://doi.org/10.1016/j.atech.2026.102584",
+    "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ElpbFxYAAAAJ&citation_for_view=ElpbFxYAAAAJ:Zph67rFs4hoC",
+    "type": "journal-article",
+    "authorship": "collaborative",
+    "category": "agriculture",
+    "keywords": [
+      "data"
+    ],
+    "featured": false,
+    "priority": 9,
+    "summary": {
+      "en": "Collaborative publication on soil-water-tension forecasts and calibrated alerts.",
+      "fa": "مقاله مشترک درباره پیش‌بینی مکش آب خاک و هشدارهای کالیبره‌شده."
+    },
+    "verification": {
+      "status": "verified",
+      "source": "https://www.sciencedirect.com/science/article/pii/S2772375526008099/pdf",
+      "checked": "2026-12-04"
+    },
+    "date": null,
+    "media": null,
+    "verified": true,
+    "source": "https://www.sciencedirect.com/science/article/pii/S2772375526008099/pdf",
+    "authorPosition": 6
+  },
+  {
+    "id": "rice-topdressing",
+    "title": "Field Demonstration of a Low-Cost NDVI-Guided Stepwise Variable-Rate Nitrogen Topdressing Applicator for Rice",
+    "authors": [
+      "Hasan Mirzakhaninafchi",
+      "Manjeet Singh",
+      "Apoorv Prakash",
+      "Santosh Kumar",
+      "Aseem Verma",
+      "Shikha Sharda",
+      "Jugminder Kaur",
+      "Parmar Raghuvirsinh",
+      "Ali Pirhadi Tavandashti",
+      "Ali Mirzakhani Nafchi",
+      "Glen Rains",
+      "Wesley Porter"
+    ],
+    "year": 2026,
+    "journal": "AgriEngineering",
+    "volume": "8",
+    "issue": "8",
+    "pages": null,
+    "article": "325",
+    "doi": "10.3390/agriengineering8080325",
+    "publisherUrl": "https://www.mdpi.com/2624-7402/8/8/325",
+    "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ElpbFxYAAAAJ&citation_for_view=ElpbFxYAAAAJ:MXK_kJrjxJIC",
+    "type": "journal-article",
+    "authorship": "collaborative",
+    "category": "agriculture",
+    "keywords": [],
+    "featured": false,
+    "priority": 10,
+    "summary": {
+      "en": "Collaborative publication on a field demonstration of variable-rate nitrogen application.",
+      "fa": "مقاله مشترک درباره نمایش میدانی کاربرد نیتروژن با نرخ متغیر."
+    },
+    "verification": {
+      "status": "verified",
+      "source": "https://api.crossref.org/works/10.3390/agriengineering8080325",
+      "checked": "2026-12-04"
+    },
+    "date": "2026-08-05",
+    "media": null,
+    "authorPosition": 9
+  },
+  {
+    "id": "soil-profile-preprint",
+    "title": "Evaluating Soil-Profile and Weather Predictor Contributions to Depth-Specific Soil Water Tension Forecasting for Irrigation Advisory Using Machine Learning and IoT Sensor Data",
+    "authors": [
+      "Deus Francis Kandamali",
+      "Wesley Porter",
+      "Erin Porter",
+      "Denis O. Kiobia",
+      "Peter C. Ngimbwa",
+      "Ali Tavandashti",
+      "Hasan Mirzakhaninafchi",
+      "Alex McLemore",
+      "Glen C. Rains"
+    ],
+    "year": 2026,
+    "journal": "SSRN",
+    "doi": "10.2139/ssrn.7365606",
+    "publisherUrl": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7365606",
+    "type": "preprint",
+    "authorship": "collaborative",
+    "category": "preprint",
+    "keywords": [
+      "data"
+    ],
+    "featured": false,
+    "priority": 20,
+    "summary": {
+      "en": "Preprint on depth-specific soil water tension forecasting. Not peer reviewed; no published counterpart was verified at review.",
+      "fa": "پیش‌چاپی درباره پیش‌بینی مکش آب خاک در عمق‌های مختلف. این اثر داوری نشده و هنگام بررسی، نسخه منتشرشده‌ای از آن تأیید نشده است."
+    },
+    "verification": {
+      "status": "verified",
+      "source": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7365606",
+      "checked": "2026-12-04"
+    },
+    "date": "2026-08-28",
+    "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ElpbFxYAAAAJ&citation_for_view=ElpbFxYAAAAJ:KlAtU1dfN6UC",
+    "authorPosition": 6
+  },
+  {
+    "id": "runway-rcc",
+    "title": "Examining the Effect of Weight and the Arrangement of Aircrafts’ Wheels on Roller-Compacted Concrete (RCC) Pavement Design of Runways Using Finite Element Method",
+    "authors": [
+      "Mahmood Manesh",
+      "Mehrdad Babaki",
+      "Ali Tavandashti"
+    ],
+    "year": 2015,
+    "journal": "Current World Environment",
+    "volume": "10",
+    "issue": "Special-Issue1",
+    "pages": "574–579",
+    "doi": "10.12944/cwe.10.special-issue1.69",
+    "publisherUrl": "https://doi.org/10.12944/cwe.10.special-issue1.69",
+    "type": "journal-article",
+    "authorship": "collaborative",
+    "category": "civil",
+    "keywords": [
+      "civil",
+      "fem"
+    ],
+    "featured": false,
+    "priority": 8,
+    "summary": {
+      "en": "Collaborative finite element study of aircraft wheel arrangements and runway pavement design.",
+      "fa": "مطالعه مشترک اجزای محدود درباره آرایش چرخ هواپیما و طراحی روسازی باند فرودگاه."
+    },
+    "verification": {
+      "status": "verified",
+      "source": "https://api.crossref.org/works/10.12944/cwe.10.special-issue1.69",
+      "checked": "2026-12-04"
+    },
+    "date": "2015-06-28",
+    "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ElpbFxYAAAAJ&citation_for_view=ElpbFxYAAAAJ:u-x6o8ySG0sC",
+    "authorPosition": 3
+  }
+]
