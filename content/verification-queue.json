@@ -1,0 +1,65 @@
+[
+  {
+    "id": "dowel-pavement",
+    "title": "Evaluating the performance of dowel in PCC pavement of roads using ABAQUS finite element software",
+    "year": 2018,
+    "category": "civil",
+    "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ElpbFxYAAAAJ&citation_for_view=ElpbFxYAAAAJ:u5HHmVD_uO8C",
+    "status": "pending",
+    "reason": "Verify full author list, venue, and paper/presentation classification against primary source before publication."
+  },
+  {
+    "id": "asabe-network",
+    "title": "A Network-Informed CFD Framework for Predicting Moisture-Driven Aflatoxin Risk Hotspots in Peanut Storage",
+    "year": null,
+    "category": "conference",
+    "scholarUrl": null,
+    "status": "pending",
+    "reason": "Verify full author list, venue, and paper/presentation classification against primary source before publication."
+  },
+  {
+    "id": "asabe-irrigation",
+    "title": "Data-Driven Irrigation Scheduling Framework Integrating IoT Sensors and Deep Learning-Based Soil Water Tension Prediction",
+    "year": 2026,
+    "category": "conference",
+    "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ElpbFxYAAAAJ&citation_for_view=ElpbFxYAAAAJ:3fE2CSJIrl8C",
+    "status": "pending",
+    "reason": "Verify full author list, venue, and paper/presentation classification against primary source before publication."
+  },
+  {
+    "id": "ipac-2025",
+    "title": "Modeling Physical and Thermal Properties of Shelled Peanuts Using CFD for Storage Condition Simulations",
+    "year": 2025,
+    "category": "conference",
+    "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ElpbFxYAAAAJ&citation_for_view=ElpbFxYAAAAJ:YsMSGLbcyi4C",
+    "status": "pending",
+    "reason": "Verify full author list, venue, and paper/presentation classification against primary source before publication."
+  },
+  {
+    "id": "pavement-design-2021",
+    "title": "Investigating the Influence of Design Parameters on the Stress Distribution of Concrete Pavements Using Analytical Methods and Finite Element Analysis",
+    "year": 2021,
+    "category": "conference",
+    "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ElpbFxYAAAAJ&citation_for_view=ElpbFxYAAAAJ:ufrVoPGSRksC",
+    "status": "pending",
+    "reason": "Verify full author list, venue, and paper/presentation classification against primary source before publication."
+  },
+  {
+    "id": "vehicle-speed-2016",
+    "title": "Sensitivity Analysis of Vehicle Speed on Flexible Pavement Failures Using the Finite Element Method in Abaqus",
+    "year": 2016,
+    "category": "conference",
+    "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ElpbFxYAAAAJ&citation_for_view=ElpbFxYAAAAJ:WF5omc3nYNoC",
+    "status": "pending",
+    "reason": "Verify full author list, venue, and paper/presentation classification against primary source before publication."
+  },
+  {
+    "id": "ramp-control-2016",
+    "title": "Evaluation and analysis of a parametric model of ramp control systems based on the level of service in urban expressways",
+    "year": 2016,
+    "category": "conference",
+    "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ElpbFxYAAAAJ&citation_for_view=ElpbFxYAAAAJ:eQOLeE2rZwMC",
+    "status": "pending",
+    "reason": "Verify full author list, venue, and paper/presentation classification against primary source before publication."
+  }
+]

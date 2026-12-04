@@ -1,0 +1,55 @@
+{
+  "name": "Ali Pirhadi Tavandashti",
+  "role": {
+    "en": "Ph.D. Student in Engineering",
+    "fa": "دانشجوی دکتری مهندسی"
+  },
+  "affiliation": {
+    "en": "College of Engineering · University of Georgia",
+    "fa": "دانشکده مهندسی · دانشگاه جورجیا"
+  },
+  "location": {
+    "en": "Athens, Georgia, USA",
+    "fa": "آتن، جورجیا، ایالات متحده"
+  },
+  "intro": {
+    "en": "Bridging physics-based modeling, experimental research, and data-driven engineering to address complex real-world challenges.",
+    "fa": "پیوند مدل‌سازی مبتنی بر فیزیک، پژوهش تجربی و مهندسی داده‌محور برای پاسخ به چالش‌های پیچیده دنیای واقعی."
+  },
+  "bio": {
+    "en": "My background spans civil and transportation engineering, with current doctoral work at the University of Georgia connecting computational fluid dynamics, experimental characterization, and engineering data analysis. I study how physical models and measurements can work together to explain complex systems, with applications in airflow, heat and moisture transport, porous materials, and postharvest storage.",
+    "fa": "پیشینه من در مهندسی عمران و حمل‌ونقل است و پژوهش دکتری کنونی من در دانشگاه جورجیا، دینامیک سیالات محاسباتی، مشخصه‌یابی تجربی و تحلیل داده‌های مهندسی را به هم پیوند می‌دهد. به بررسی این موضوع می‌پردازم که مدل‌های فیزیکی و اندازه‌گیری‌ها چگونه می‌توانند در کنار یکدیگر رفتار سامانه‌های پیچیده را توضیح دهند؛ با کاربردهایی در جریان هوا، انتقال حرارت و رطوبت، مواد متخلخل و نگهداری محصولات پس از برداشت."
+  },
+  "philosophy": {
+    "en": "A useful model must be physically defensible, tested against measurements, and clear about its limits. My methodological interests connect simulation design, experimental evidence, and careful evaluation of predictive models.",
+    "fa": "یک مدل کاربردی باید از نظر فیزیکی قابل دفاع باشد، با اندازه‌گیری‌ها ارزیابی شود و محدودیت‌هایش روشن باشد. علایق روش‌شناختی من طراحی شبیه‌سازی، شواهد تجربی و ارزیابی دقیق مدل‌های پیش‌بینی را به یکدیگر پیوند می‌دهد."
+  },
+  "experience": [
+    {
+      "en": "Develop and validate CFD models of airflow, temperature, humidity, and moisture-related behavior in bulk peanut storage.",
+      "fa": "توسعه و اعتبارسنجی مدل‌های CFD برای جریان هوا، دما، رطوبت نسبی و رفتار مرتبط با رطوبت در نگهداری توده‌ای بادام‌زمینی."
+    },
+    {
+      "en": "Characterize material properties experimentally and use measurements to define model inputs and evaluate simulations.",
+      "fa": "مشخصه‌یابی تجربی خواص مواد و استفاده از اندازه‌گیری‌ها برای تعیین ورودی‌های مدل و ارزیابی شبیه‌سازی."
+    },
+    {
+      "en": "Process multi-sensor records and evaluate forecasting workflows with temporal-leakage controls.",
+      "fa": "پردازش داده‌های چندحسگری و ارزیابی گردش‌کارهای پیش‌بینی با کنترل نشت زمانی اطلاعات."
+    }
+  ],
+  "skills": [
+    {
+      "en": "ANSYS Fluent · CFD · porous-media modeling · coupled heat and mass transfer · model validation",
+      "fa": "ANSYS Fluent · دینامیک سیالات محاسباتی · مدل‌سازی محیط متخلخل · انتقال هم‌زمان حرارت و جرم · اعتبارسنجی مدل"
+    },
+    {
+      "en": "Python · engineering data analysis · sensor-data processing · predictive modeling · machine-learning-assisted workflows",
+      "fa": "Python · تحلیل داده‌های مهندسی · پردازش داده‌های حسگر · مدل‌سازی پیش‌بینانه · گردش‌کارهای مبتنی بر یادگیری ماشین"
+    },
+    {
+      "en": "Experimental design · material characterization · environmental sensing · scientific visualization · technical writing",
+      "fa": "طراحی آزمایش · مشخصه‌یابی مواد · پایش محیطی · مصورسازی علمی · نگارش فنی"
+    }
+  ]
+}

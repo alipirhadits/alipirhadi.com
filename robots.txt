@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /content/
+Disallow: /scripts/
+Disallow: /qa/
+Sitemap: https://alipirhadi.com/sitemap.xml

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "asabe-prs",
+    "title": {
+      "en": "ASABE competition recognition",
+      "fa": "تقدیر در رقابت ASABE"
+    },
+    "organization": {
+      "en": "PRS Technical Community · ASABE Annual International Meeting",
+      "fa": "جامعه فنی PRS · نشست بین‌المللی سالانه ASABE"
+    },
+    "location": {
+      "en": "Indianapolis, Indiana",
+      "fa": "ایندیاناپولیس، ایندیانا"
+    },
+    "presentation": "A Network-Informed CFD Framework for Predicting Moisture-Driven Aflatoxin Risk Hotspots in Peanut Storage",
+    "date": null,
+    "rank": null,
+    "source": "Owner-provided CV",
+    "approved": true
+  }
+]

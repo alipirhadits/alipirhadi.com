@@ -1,0 +1,10 @@
+node_modules/
+.local/
+qa/screenshots/
+qa/browser-results.json
+qa/lighthouse*.json
+qa/*-results.json
+qa/performance-summary.json
+qa/external-links.json
+*.log
+!assets/fonts/OFL.txt

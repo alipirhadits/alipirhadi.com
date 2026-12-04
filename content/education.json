@@ -1,0 +1,46 @@
+[
+  {
+    "degree": {
+      "en": "Ph.D. in Engineering",
+      "fa": "دکتری مهندسی"
+    },
+    "institution": {
+      "en": "University of Georgia · College of Engineering, USA",
+      "fa": "دانشگاه جورجیا · دانشکده مهندسی، ایالات متحده"
+    },
+    "status": {
+      "en": "Ongoing",
+      "fa": "در حال تحصیل"
+    }
+  },
+  {
+    "degree": {
+      "en": "M.Sc. in Civil Engineering — Road & Transportation",
+      "fa": "کارشناسی ارشد مهندسی عمران — راه و ترابری"
+    },
+    "institution": {
+      "en": "Payame Noor University, Iran",
+      "fa": "دانشگاه پیام نور، ایران"
+    }
+  },
+  {
+    "degree": {
+      "en": "B.Sc. in Civil Engineering",
+      "fa": "کارشناسی مهندسی عمران"
+    },
+    "institution": {
+      "en": "Islamic Azad University, Ahwaz, Iran",
+      "fa": "دانشگاه آزاد اسلامی، اهواز، ایران"
+    }
+  },
+  {
+    "degree": {
+      "en": "Associate Degree in Civil Engineering",
+      "fa": "کاردانی مهندسی عمران"
+    },
+    "institution": {
+      "en": "Borujerd Technical College, Iran",
+      "fa": "آموزشکده فنی بروجرد، ایران"
+    }
+  }
+]
