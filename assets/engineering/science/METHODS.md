@@ -1,6 +1,6 @@
 # A+ demonstration methods and limitations
 
-Prepared for visual approval, 5 December 2026. These independently generated generic demonstrations are not Ali Pirhadi Tavandashti's research results. No private geometry, measurements, sensor coordinates, manuscripts, or proprietary code were used. No ANSYS Fluent or ABAQUS calculation or screenshot is represented. All assets await owner approval and replacement with approved research media.
+Independent demonstration methods, prepared 5 December 2026. Website publication approved by the founder on 7 December 2026; the demonstrations remain distinct from owner research results. These independently generated generic demonstrations are not Ali Pirhadi Tavandashti's research results. No private geometry, measurements, sensor coordinates, manuscripts, or proprietary code were used. No ANSYS Fluent or ABAQUS calculation or screenshot is represented. The supplied demonstrations are approved for display as clearly labeled demonstrations. Replacements with owner research media require approval of those exact assets.
 
 ## Potential flow and tracer replay
 
@@ -28,7 +28,7 @@ Pavement assembly, porous geometry and experimental fixture are procedural illus
 
 ## Reproduction and asset replacement
 
-Run `python design-exploration/aplus/science/compute.py`, then `python design-exploration/aplus/science/render.py` from the repository root in an isolated scientific environment. Set `MAKE_VIDEO=0` to omit video rendering. Raw fields are generated under ignored `.local/aplus-data/`; verification metrics are recorded beside this file. Runtime versions are in `verification.json`, `../assets/renderer.json` and `requirements.txt`. Different graphics drivers may alter rendered pixels. Rebuild only this prototype using `node design-exploration/aplus/build.mjs`.
+Run `python assets/engineering/science/compute.py`, then `python assets/engineering/science/render.py` from the repository root in an isolated scientific environment. Set `MAKE_VIDEO=0` to omit video rendering. Raw fields are generated under ignored `.local/aplus-data/`; verification metrics are recorded beside this file. Runtime versions are in `verification.json`, `../renderer.json` and `requirements.txt`. Different graphics drivers may alter rendered pixels. Rebuild the website using `node scripts/build.mjs`.
 
 Source PNGs and full WebPs are 1800 × 1100; responsive WebPs are separately named `-900.webp`. Video is 1280 × 720, 12 fps, 60 frames. Screenshot originals are captured at their native viewport size and are never resized. Labels and alt text live in `../content.json`; asset references live in `../build.mjs`. Replace media and provenance together after owner approval. No generated demonstration may be relabeled as an owner's validated result.
 

@@ -1,8 +1,8 @@
 {
-  "scope": "Founder-authorized development branch integration only; public release requires final approval",
-  "sourceRegistry": "design-exploration/aplus/PROVENANCE.json",
+  "scope": "Founder-authorized production website release, 7 December 2026. Demonstrations are not owner research results.",
+  "sourceRegistry": "/assets/engineering/PROVENANCE.json",
   "integratedBase": "/assets/engineering/",
-  "mapping": "Original assets/<ID> files are preserved byte for byte under assets/engineering/<ID>. Science directory is a provenance snapshot; reproduce from canonical design-exploration/aplus/science source.",
+  "mapping": "Original demonstration assets are under assets/engineering/. Canonical numerical reproduction source is assets/engineering/science/. Historical prototype copies are excluded from publication.",
   "originals": {
     "assets/engineering/experimental-fixture-900.webp": "a2d804cf7ad854541c89a44da60ffa05cf710164ed2d4b9f97d0a473f1ebde00",
     "assets/engineering/experimental-fixture.png": "16404b75d2425c63d79eaa7640e98441898a8e8b08db9d44f2fc8d3b0e7abbf0",

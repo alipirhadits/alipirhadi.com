@@ -1,3 +1,5 @@
+> Historical approval-stage evidence for commit 38a6fe6. Production release was subsequently authorized; see [RELEASE.md](RELEASE.md).
+
 # Full-site development implementation review
 
 Finalized December 7, 2026. Branch: `feature/visual-engineering-redesign`. Founder approval authorized development integration; merge, deployment and public release remain unauthorized. Academy, LMS, courses and educational tools remain deferred.

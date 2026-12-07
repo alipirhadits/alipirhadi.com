@@ -9,7 +9,7 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 import imageio.v2 as imageio
 
-ROOT=Path(__file__).resolve().parents[3];DATA=ROOT/'.local/aplus-data';ASSETS=Path(__file__).resolve().parents[1]/'assets';ASSETS.mkdir(exist_ok=True)
+ROOT=Path(__file__).resolve().parents[3];DATA=ROOT/'.local/aplus-data';ASSETS=Path(__file__).resolve().parents[1];ASSETS.mkdir(exist_ok=True)
 pv.OFF_SCREEN=True
 BAR=dict(color='white',title_font_size=20,label_font_size=16,width=.38,height=.065,position_x=.06,position_y=.04,n_labels=4,fmt='%.2f',vertical=False)
 

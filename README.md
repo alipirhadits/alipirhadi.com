@@ -1,4 +1,4 @@
-> Current implementation review: [qa/FULLSITE-REVIEW.md](qa/FULLSITE-REVIEW.md). Earlier Phase 2 and A+ measurements are historical and do not describe this build.
+> Production release authorization: [qa/RELEASE.md](qa/RELEASE.md). Approved implementation review: [qa/FULLSITE-REVIEW.md](qa/FULLSITE-REVIEW.md). Earlier Phase 2 and A+ measurements are historical and do not describe this build.
 
 # Ali Pirhadi Tavandashti — engineering & research
 
