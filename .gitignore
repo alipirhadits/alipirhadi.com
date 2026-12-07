@@ -8,3 +8,6 @@ qa/performance-summary.json
 qa/external-links.json
 *.log
 !assets/fonts/OFL.txt
+
+# Historical design concepts remain local and must not be published.
+/design-exploration/
