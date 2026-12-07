@@ -1,3 +1,5 @@
+> Current implementation review: [qa/FULLSITE-REVIEW.md](qa/FULLSITE-REVIEW.md). Earlier Phase 2 and A+ measurements are historical and do not describe this build.
+
 # Ali Pirhadi Tavandashti — engineering & research
 
 A bilingual, dependency-free static portfolio for [alipirhadi.com](https://alipirhadi.com). English is the default; Persian lives at `/fa/`. Generated HTML is committed at the repository root for the existing GitHub Pages **main / root** publishing configuration. No server runtime, account service, analytics, database, or paid hosting is required.
@@ -6,10 +8,10 @@ A bilingual, dependency-free static portfolio for [alipirhadi.com](https://alipi
 
 - `content/`: profile, education, research, publications, projects, gallery, awards, news, social links, site configuration, and English/Persian UI copy.
 - `scripts/build.mjs`: shared semantic page templates and generation, sitemap, robots, BibTeX, structured data. Uses only Node built-ins, Node 20+.
-- `scripts/home.mjs`: homepage composition and lightweight conceptual engineering SVG symbols. These icons contain no research data.
+- `scripts/visual.mjs`: generated homepage, Research, Projects and Gallery templates reading bilingual `content/visuals.json` plus existing research/publication/project records. `scripts/home.mjs` retains the shared legacy icon helper.
 - `assets/site.css`: responsive light/dark design, RTL, focus states, print layout, reduced motion.
 - `assets/site.js`: progressively enhanced search/filters/sort, theme, mobile menu, optional media fullscreen.
-- `assets/theme.js`: persisted theme before first paint. Default is dark.
+- `assets/theme.js`: persisted theme before first paint. Default is light; an explicit saved preference is retained.
 - Root `index.html`, section directories, and `fa/`: generated pages; content remains readable without JavaScript.
 - `content/verification-queue.json`: incomplete bibliographic records, excluded from rendered pages and totals. This is public metadata only, never a place for confidential notes.
 - `qa/REPORT.md`: measured checks and limitations. Screenshots and machine results are local ignored files; do not commit them without reviewing all pixels for private material.
@@ -30,9 +32,9 @@ For browser tests, install Playwright as local development tooling or use the bu
 
 ## Homepage identity and content selection
 
-The official English name is the primary heading in both languages. The professional subtitle, specializations, and secondary brand statement are translation fields. The photograph remains controlled by the single `profileImage` entry.
+The official English name remains Ali Pirhadi Tavandashti. Persian identity headings use علی پیرهادی تواندشتی; bibliographic author names remain unchanged. The professional subtitle, specializations, and secondary brand statement are translation fields. The photograph remains controlled by the single `profileImage` entry.
 
-In `content/site.json`, `homeResearchAreas` orders six existing research IDs and `homePublicationIds` selects the three homepage cards. These reuse verified publication metadata; the five first-author records remain on the Publications page and web CV. Changing the homepage selection does not change authorship or publication verification. Cards never feature collaborative work, even if an unsuitable ID is configured.
+In `content/visuals.json`, the paired English/Persian cards order six research visuals. In `content/site.json`, `homePublicationIds` selects three verified first-author records. These reuse verified publication metadata; the five first-author records remain on the Publications page and web CV. Changing the homepage selection does not change authorship or publication verification. Cards never feature collaborative work, even if an unsuitable ID is configured.
 
 The homepage omits the former repeated publication timeline. Its optional milestones section uses only approved `content/news.json` entries; the Awards page retains the automatically generated publication timeline. Do not manually add a duplicate publication announcement to homepage news without an editorial reason.
 

@@ -1,3 +1,5 @@
+> Historical Phase 2 baseline. For the current development implementation, evidence, performance and limitations see [FULLSITE-REVIEW.md](FULLSITE-REVIEW.md). These older measurements are not current-build claims.
+
 # Phase 2 design and quality review — 4 December 2026
 
 ## Implementation and release scope

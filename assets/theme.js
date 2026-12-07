@@ -1,1 +1,1 @@
-try { const theme = localStorage.getItem('ap-theme'); if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme; } catch {}
+try { const theme=localStorage.getItem('ap-theme'); document.documentElement.dataset.theme=(theme==='dark'||theme==='light')?theme:'light'; } catch {}

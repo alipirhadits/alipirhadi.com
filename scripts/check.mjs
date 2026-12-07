@@ -15,7 +15,8 @@ assert.equal((home.match(/data-featured-publication=/g)||[]).length,3,'homepage 
 assert.equal((home.match(/data-expertise=/g)||[]).length,6,'balanced expertise areas');
 const approvedNews=JSON.parse(await fs.readFile('content/news.json')).filter(n=>n.approved&&n.date);
 if(!approvedNews.length)assert(!home.includes('class="timeline"'),'empty news must not repeat publications');
-const {homePage}=await import('./home.mjs');
+const {visualPages}=await import('./visual.mjs');
+const homePage=cfg=>visualPages({lang:'en',...cfg}).home();
 const base={site,profile:JSON.parse(await fs.readFile('content/profile.json')),research:JSON.parse(await fs.readFile('content/research.json')),verified:pubs.filter(p=>p.verification.status==='verified'),t:en,local:v=>v?.en||v,esc:s=>String(s??''),link:()=>'',geometry:()=>'',award:()=>'',project:()=>'<i data-approved-project></i>',media:()=>'<i data-approved-media></i>',news:[]};
 const gated=homePage({...base,projects:[{featured:true,approved:false,confidentiality:'public'},{featured:true,approved:true,confidentiality:'private'},{featured:false,approved:true,confidentiality:'public'}],gallery:[{featured:true,approved:false},{featured:false,approved:true}]});
 assert(!gated.includes('featured-projects')&&!gated.includes('featured-media'),'unapproved/unfeatured assets must stay hidden');

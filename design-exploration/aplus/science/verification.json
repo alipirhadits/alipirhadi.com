@@ -1,0 +1,90 @@
+{
+  "flow": {
+    "grid": [
+      301,
+      151
+    ],
+    "unknowns": 32809,
+    "relative_linear_residual": 5.45238868450599e-15,
+    "inlet_flux": 0.3333489086821882,
+    "outlet_flux": 0.333348908682989,
+    "relative_flux_imbalance": 2.4022993530349442e-12,
+    "mean_inlet_gradient": 0.13333956347287515,
+    "inlet_flux_change_from_coarse": 0.004390376982289877
+  },
+  "fem": {
+    "nodes": 4282,
+    "triangles": 8200,
+    "E_Pa": 70000000000.0,
+    "nu": 0.3,
+    "thickness_m": 0.008,
+    "traction_Pa": 1000000.0,
+    "dimensions_m": [
+      0.24,
+      0.12
+    ],
+    "hole_radius_m": 0.023,
+    "relative_linear_residual": 6.629896394566286e-13,
+    "relative_force_imbalance": 1.712407993181842e-13,
+    "max_displacement_m": 4.178596933791856e-06,
+    "max_element_von_mises_Pa": 3588490.419817362,
+    "uniform_tension_patch_relative_stress_error": 3.0500814318656924e-14
+  },
+  "thermal": {
+    "grid": [
+      181,
+      101
+    ],
+    "unknowns": 17919,
+    "relative_linear_residual": 3.9690945778589044e-15,
+    "relative_heat_balance_error": 7.360744796406661e-13
+  },
+  "thermal_1D_checks": [
+    {
+      "grid": [
+        2,
+        31
+      ],
+      "unknowns": 58,
+      "relative_linear_residual": 1.2616634652038656e-15,
+      "relative_heat_balance_error": 1.2862139337138855e-14,
+      "relative_L2_error_1D_solution": 0.012034704858230954
+    },
+    {
+      "grid": [
+        2,
+        61
+      ],
+      "unknowns": 118,
+      "relative_linear_residual": 1.615616465262233e-15,
+      "relative_heat_balance_error": 1.2648071890241115e-13,
+      "relative_L2_error_1D_solution": 0.008019411865415091
+    },
+    {
+      "grid": [
+        2,
+        121
+      ],
+      "unknowns": 238,
+      "relative_linear_residual": 2.260706984189332e-15,
+      "relative_heat_balance_error": 1.315120440532834e-12,
+      "relative_L2_error_1D_solution": 0.004017441745717497
+    },
+    {
+      "grid": [
+        2,
+        241
+      ],
+      "unknowns": 478,
+      "relative_linear_residual": 3.4620969463686754e-15,
+      "relative_heat_balance_error": 1.5895063043573347e-12,
+      "relative_L2_error_1D_solution": 0.002010693430902039
+    }
+  ],
+  "tracer_count": 35,
+  "software": {
+    "python": "3.12.14",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  }
+}
