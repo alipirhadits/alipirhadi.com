@@ -35,3 +35,4 @@ jobs:
           node scripts/serve.mjs > "$RUNNER_TEMP/portfolio-preview.log" 2>&1 &
           for i in $(seq 1 20); do curl --fail --silent http://127.0.0.1:4194/ >/dev/null && break; sleep 1; done
           node scripts/browser-test.mjs
+          node scripts/showcase-test.mjs

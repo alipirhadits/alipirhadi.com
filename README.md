@@ -54,6 +54,10 @@ Only `verification.status: "verified"` records render or count. Counts, filters,
 
 BibTeX is generated per verified record with author metadata under `assets/publications/`. Article numbers use `eid`; pages use `pages`. Export does not invent final pagination for online-first papers. Keep original titles, author spellings, venues, and identifiers in both languages. The owner name is emphasized in citations without altering it. Before promoting a queued record, confirm complete authorship and published-paper versus presentation classification.
 
+## Scientific showcase
+
+See [the component and scientific-media workflow](docs/SCIENTIFIC-SHOWCASE.md) for the shared case-study templates, classified gallery, evidence gates, asset replacement and focused regression tests. Demonstrations remain separate from owner project records.
+
 ## Projects and scientific media
 
 Copy `content/templates/project.json` into `content/projects.json`. Fill all relevant bilingual fields, evidence, the specific documented role, verified results, related publication IDs, approved media, and an optional public repository. Both `approved: true` and `confidentiality: "public"` are required to display. Set `featured: true` to also include it on the homepage (up to three cards). Empty homepage project sections are omitted entirely. The Projects page stays clean, with a link to published work. Categories do not establish expertise. Never automatically import other repositories.

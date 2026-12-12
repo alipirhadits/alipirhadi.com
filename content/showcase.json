@@ -1,0 +1,252 @@
+{
+  "ui": {
+    "en": {
+      "capabilities": "Research capabilities",
+      "capabilityNote": "Methods and areas of interest. The demonstrations below illustrate numerical techniques; they are separate from published research.",
+      "studies": "Inside the numerical method",
+      "studyIntro": "Three reproducible demonstrations. Generic geometry, explicit assumptions, inspectable evidence.",
+      "objective": "Objective",
+      "methodology": "Methodology",
+      "findings": "Numerical checks",
+      "limitations": "Scientific limitations",
+      "details": "Explore the study",
+      "reading": "Related published work",
+      "readingNote": "Bibliographic context only. These publications do not report the demonstration shown here.",
+      "contributions": "Published work & documented contributions",
+      "contributionNote": "Verified first-author publications are linked below. Author order does not establish a specific individual contribution. Project roles and research figures appear only with supporting evidence and explicit public approval.",
+      "projectNote": "Owner project case studies will appear here when approved for public release. Explore the independently computed demonstrations below or the verified publications.",
+      "discipline": "Discipline",
+      "classification": "Asset classification",
+      "all": "All",
+      "reset": "Reset gallery filters",
+      "count": "visuals",
+      "noResults": "No visuals match these filters.",
+      "galleryTitle": "Scientific visualization library",
+      "galleryIntro": "Inspect geometry, fields and verification studies. Every figure carries its scientific classification and method.",
+      "original": "Open original PNG",
+      "previous": "Previous visual",
+      "next": "Next visual",
+      "position": "Visual",
+      "of": "of",
+      "play": "Play animation",
+      "videoError": "Playback is unavailable. Use the static image or download the MP4.",
+      "download": "Download MP4",
+      "noJs": "All visuals are shown. Enable JavaScript for filters and the enlarged viewer; original images remain accessible through the links.",
+      "computed": "Independent computed demo",
+      "conceptual": "Conceptual illustration",
+      "verification": "Numerical verification",
+      "owner": "Approved research media",
+      "cfd": "CFD & fluid mechanics",
+      "fem": "FEM & mechanics",
+      "pavement": "Pavement engineering",
+      "thermal": "Heat transfer",
+      "porous": "Porous media",
+      "experiments": "Experimental methods",
+      "computing": "Scientific computing",
+      "heroReference": "CFD & fluid mechanics — computed flow in the hero",
+      "fullGallery": "Explore the scientific gallery",
+      "evidence": "Reproducible methods & verification data",
+      "role": "Documented role",
+      "results": "Documented findings",
+      "source": "Supporting evidence",
+      "tools": "Tools"
+    },
+    "fa": {
+      "capabilities": "توانمندی‌های پژوهشی",
+      "capabilityNote": "روش‌ها و زمینه‌های مورد علاقه. نمونه‌های زیر روش‌های عددی را نمایش می‌دهند و از پژوهش‌های منتشرشده مستقل هستند.",
+      "studies": "درون روش عددی",
+      "studyIntro": "سه نمونه بازتولیدپذیر؛ هندسه عمومی، فرض‌های روشن و شواهد قابل بررسی.",
+      "objective": "هدف",
+      "methodology": "روش‌شناسی",
+      "findings": "بررسی‌های عددی",
+      "limitations": "محدودیت‌های علمی",
+      "details": "بررسی جزئیات نمونه",
+      "reading": "پژوهش منتشرشده مرتبط",
+      "readingNote": "صرفاً برای ارتباط موضوعی؛ این مقالات نتایج نمونه نمایشی حاضر را گزارش نمی‌کنند.",
+      "contributions": "آثار منتشرشده و مشارکت‌های مستند",
+      "contributionNote": "مقالات تأییدشده با نویسندگی اول در زیر پیوند داده شده‌اند. ترتیب نویسندگان به‌تنهایی سهم مشخص فردی را اثبات نمی‌کند. نقش‌ها و تصاویر پژوهشی فقط با شواهد و تأیید صریح انتشار عمومی نمایش داده می‌شوند.",
+      "projectNote": "مطالعات موردی پروژه‌های صاحب وب‌سایت پس از تأیید انتشار عمومی در این بخش قرار می‌گیرند. اکنون نمونه‌های مستقل محاسباتی زیر یا مقالات تأییدشده را ببینید.",
+      "discipline": "حوزه مهندسی",
+      "classification": "نوع محتوای علمی",
+      "all": "همه",
+      "reset": "بازنشانی فیلترهای گالری",
+      "count": "تصویر و پویانمایی",
+      "noResults": "موردی با این فیلترها یافت نشد.",
+      "galleryTitle": "کتابخانه تصویرسازی علمی",
+      "galleryIntro": "هندسه، میدان‌های محاسباتی و بررسی‌های صحت عددی؛ همراه با نوع محتوا و روش هر تصویر.",
+      "original": "بازکردن تصویر اصلی PNG",
+      "previous": "تصویر قبلی",
+      "next": "تصویر بعدی",
+      "position": "نمایش",
+      "of": "از",
+      "play": "پخش پویانمایی",
+      "videoError": "پخش امکان‌پذیر نیست. تصویر ثابت را ببینید یا فایل MP4 را دریافت کنید.",
+      "download": "دریافت MP4",
+      "noJs": "همه تصاویر نمایش داده می‌شوند. برای فیلترها و نمایش بزرگ، جاوااسکریپت را فعال کنید؛ پیوند تصاویر اصلی همچنان در دسترس است.",
+      "computed": "نمونه محاسباتی مستقل",
+      "conceptual": "تصویرسازی مفهومی",
+      "verification": "بررسی صحت عددی",
+      "owner": "رسانه پژوهشی تأییدشده",
+      "cfd": "CFD و مکانیک سیالات",
+      "fem": "FEM و مکانیک",
+      "pavement": "مهندسی روسازی",
+      "thermal": "انتقال حرارت",
+      "porous": "محیط متخلخل",
+      "experiments": "روش‌های آزمایشگاهی",
+      "computing": "محاسبات علمی",
+      "heroReference": "CFD و مکانیک سیالات — میدان جریان محاسبه‌شده در نمای آغازین",
+      "fullGallery": "مشاهده گالری علمی",
+      "evidence": "روش‌های بازتولیدپذیر و داده‌های بررسی صحت",
+      "role": "نقش مستند",
+      "results": "یافته‌های مستند",
+      "source": "شواهد پشتیبان",
+      "tools": "ابزارها"
+    }
+  },
+  "extraAssets": [
+    {
+      "id": "porous",
+      "asset": "porous-geometry",
+      "kind": "conceptual",
+      "category": "porous",
+      "title": {
+        "en": "Irregular-grain porous geometry",
+        "fa": "هندسه متخلخل با دانه‌های نامنظم"
+      },
+      "caption": {
+        "en": "Procedurally generated generic grains; no packing, permeability or flow solution.",
+        "fa": "دانه‌های عمومی با تولید رویه‌ای؛ بدون حل تراکم، نفوذپذیری یا جریان."
+      },
+      "method": {
+        "en": "Original conceptual geometry. Grain placement is illustrative, not a gravitational packing simulation or a reconstruction of research material.",
+        "fa": "هندسه مفهومی اصیل؛ جانمایی دانه‌ها نمایشی است و شبیه‌سازی تراکم گرانشی یا بازسازی ماده پژوهشی نیست."
+      }
+    },
+    {
+      "id": "flow-geometry",
+      "asset": "flow-hero",
+      "kind": "computed",
+      "category": "cfd",
+      "title": {
+        "en": "Potential flow · three-dimensional view",
+        "fa": "جریان پتانسیل · نمای سه‌بعدی"
+      },
+      "caption": {
+        "en": "Alternate view of the same independent 2D potential-flow solution, extruded for display. Not a separate study.",
+        "fa": "نمای دیگر از همان حل مستقل دوبعدی جریان پتانسیل با امتداد هندسه برای نمایش؛ مطالعه‌ای جداگانه نیست."
+      },
+      "methodIndex": 0
+    },
+    {
+      "id": "flow-animation",
+      "asset": "flow-hero",
+      "kind": "computed",
+      "category": "cfd",
+      "video": "flow-tracers",
+      "title": {
+        "en": "Particle transport · steady-field replay",
+        "fa": "انتقال ذرات · بازپخش در میدان پایا"
+      },
+      "caption": {
+        "en": "RK4 trajectories through the same steady 2D field. Reinjection is a visual loop; playback time is not physical time. No transient 3D CFD.",
+        "fa": "مسیرهای RK4 در همان میدان دوبعدی پایا؛ ورود دوباره ذرات صرفاً حلقه نمایشی است و زمان پخش زمان فیزیکی نیست. حل CFD سه‌بعدی گذرا انجام نشده است."
+      },
+      "methodIndex": 0
+    }
+  ],
+  "cases": [
+    {
+      "id": "plate-elasticity",
+      "assetId": "fem",
+      "methodIndex": 1,
+      "title": {
+        "en": "Stress around an opening",
+        "fa": "تنش پیرامون بازشو"
+      },
+      "objective": {
+        "en": "Explore small-strain stress redistribution in a generic perforated plate under edge traction.",
+        "fa": "بررسی بازتوزیع تنش در کرنش کوچک برای ورق عمومی سوراخ‌دار تحت کشش لبه."
+      },
+      "findings": {
+        "en": "The uniform-tension patch test checks the constant-strain element implementation. Force balance and the linear residual are recorded in the verification data.",
+        "fa": "آزمون وصله کشش یکنواخت، پیاده‌سازی المان کرنش ثابت را بررسی می‌کند. تعادل نیرو و باقیمانده حل خطی در داده‌های بررسی صحت ثبت شده‌اند."
+      },
+      "limitations": {
+        "en": "Linear isotropic plane stress. Maximum element stress is not mesh-converged. No plasticity, contact, damage or ABAQUS computation. Rendered deformation is amplified ×2000.",
+        "fa": "تنش صفحه‌ای خطی همسانگرد؛ بیشینه تنش المانی از نظر شبکه همگرا نشده است. بدون پلاستیسیته، تماس، آسیب یا محاسبه در ABAQUS. تغییرشکل نمایشی ۲۰۰۰ برابر بزرگ شده است."
+      },
+      "metric": {
+        "path": "fem.uniform_tension_patch_relative_stress_error",
+        "label": {
+          "en": "Patch-test relative stress error",
+          "fa": "خطای نسبی تنش در آزمون وصله"
+        }
+      },
+      "relatedAreas": [
+        "fem"
+      ]
+    },
+    {
+      "id": "potential-flow",
+      "assetId": "cfd",
+      "methodIndex": 0,
+      "title": {
+        "en": "Flow through a constricted passage",
+        "fa": "جریان در گذرگاه با مقطع متغیر"
+      },
+      "objective": {
+        "en": "Inspect how generic obstacles redirect an inviscid potential-flow field and its tracer trajectories.",
+        "fa": "بررسی تغییر مسیر میدان جریان پتانسیل غیرلزج و مسیر ذرات در حضور موانع عمومی."
+      },
+      "findings": {
+        "en": "The discrete solution satisfies the prescribed boundary potentials and near-zero flux imbalance. These are internal numerical checks, not experimental validation.",
+        "fa": "حل گسسته، پتانسیل‌های مرزی تجویزشده و عدم تعادل شار نزدیک صفر را برآورده می‌کند. این‌ها بررسی‌های داخلی عددی هستند، نه اعتبارسنجی آزمایشگاهی."
+      },
+      "limitations": {
+        "en": "Steady, inviscid, irrotational 2D flow, extruded for display. No viscous boundary layers, turbulence or drag prediction. Not an ANSYS Fluent result.",
+        "fa": "جریان دوبعدی پایا، غیرلزج و بدون چرخش با امتداد هندسه برای نمایش؛ بدون لایه مرزی لزج، آشفتگی یا پیش‌بینی پسا. خروجی ANSYS Fluent نیست."
+      },
+      "metric": {
+        "path": "flow.relative_flux_imbalance",
+        "label": {
+          "en": "Relative flux imbalance",
+          "fa": "عدم تعادل نسبی شار"
+        }
+      },
+      "relatedAreas": [
+        "cfd"
+      ]
+    },
+    {
+      "id": "layered-conduction",
+      "assetId": "transport",
+      "methodIndex": 2,
+      "title": {
+        "en": "Heat across layered materials",
+        "fa": "انتقال حرارت در مواد لایه‌ای"
+      },
+      "objective": {
+        "en": "Inspect steady conduction across three dimensionless conductivity regions and verify a separate one-dimensional series-resistance benchmark.",
+        "fa": "بررسی هدایت پایا در سه ناحیه با رسانندگی بی‌بُعد و بررسی صحت با معیار مستقل یک‌بعدی مقاومت‌های سری."
+      },
+      "findings": {
+        "en": "The one-dimensional benchmark error decreases with refinement; the two-dimensional solve records its own heat-balance check. Small balance error alone does not prove continuum accuracy.",
+        "fa": "خطای معیار یک‌بعدی با ریزشدن شبکه کاهش می‌یابد؛ برای حل دوبعدی نیز بررسی مستقل تعادل حرارت ثبت شده است. خطای تعادل کوچک به‌تنهایی دقت حل پیوسته را اثبات نمی‌کند."
+      },
+      "limitations": {
+        "en": "Steady 2D conduction only. No convection, moisture coupling, thermal contact resistance or 3D temperature solve. The extruded geometry does not add a third solution dimension.",
+        "fa": "فقط هدایت دوبعدی پایا؛ بدون همرفت، کوپل رطوبت، مقاومت تماس حرارتی یا حل دمای سه‌بعدی. امتداد هندسه، بُعد سوم به حل اضافه نمی‌کند."
+      },
+      "metric": {
+        "path": "thermal.relative_heat_balance_error",
+        "label": {
+          "en": "Relative heat-balance error",
+          "fa": "خطای نسبی تعادل حرارت"
+        }
+      },
+      "relatedAreas": [
+        "transport"
+      ]
+    }
+  ]
+}

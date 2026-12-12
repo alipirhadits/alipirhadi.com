@@ -38,5 +38,9 @@
   "evidence": [],
   "confidentiality": "private",
   "approved": false,
-  "featured": false
+  "featured": false,
+  "limitations": {
+    "en": "",
+    "fa": ""
+  }
 }
