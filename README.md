@@ -40,9 +40,9 @@ The homepage omits the former repeated publication timeline. Its optional milest
 
 ## Deployment and review
 
-Work on `feature/initial-bilingual-portfolio` or a new dedicated branch. Regenerate, test, inspect the diff, and open a PR against `main`. Do not merge until the owner has reviewed the local preview and public content. GitHub Pages publishes when the approved PR is merged into `main`; build output is already in the root. Preserve `CNAME` (`alipirhadi.com`) and `.nojekyll`. Do not change DNS, domain verification, Pages settings, or HTTPS settings as part of ordinary updates.
+Create a dedicated development branch from the current remote `main`. Regenerate, test, inspect the diff, and open a PR against `main`. Do not merge until the owner has reviewed the local preview and public content. GitHub Pages publishes when the approved PR is merged into `main`; build output is already in the root. Preserve `CNAME` (`alipirhadi.com`) and `.nojekyll`. Do not change DNS, domain verification, Pages settings, or HTTPS settings as part of ordinary updates.
 
-To recover a broken deployment, revert the faulty merge in a new reviewed PR, rebuild if source content changed, test, and merge the revert. Check GitHub Pages deployment status and domain/HTTPS status in GitHub. Do not delete the CNAME or change DNS to repair application code. No live deployment or indexing is claimed by this implementation.
+To recover a broken deployment, revert the faulty merge in a new reviewed PR, rebuild if source content changed, test, and merge the revert. Check GitHub Pages deployment status and domain/HTTPS status in GitHub. Do not delete the CNAME or change DNS to repair application code. The approved A+ site was deployed on December 7, 2026 at production commit `371475286765b6f14c0457c412bc537536298ff4`. Search indexing status is not claimed.
 
 ## Publication updates
 
@@ -60,11 +60,11 @@ Copy `content/templates/project.json` into `content/projects.json`. Fill all rel
 
 For gallery items, copy `content/templates/media.json` into `content/gallery.json`. Upload only an approved public image to `assets/images/figures/` or a project image to `assets/images/projects/`. Use compressed WebP/PNG/JPEG, descriptive bilingual alt text, source dimensions, a scientific description, and evidence. Set approval only after review. Set `featured: true` to include approved media on the homepage (up to three items); no empty media section or broken thumbnail is shown when there are none. Images are lazy-loaded. GIFs use `type: "image"`; prefer a controlled MP4 for large animations and provide a static alternative for motion-sensitive readers.
 
-For video, use `type: "video"`, an MP4 under `assets/videos/`, an optional compressed `thumbnail`, and a WebVTT `captions` path when speech is present. Controls, responsive sizing, `preload="none"`, and optional fullscreen are built in. Supply descriptive captions in the relevant language; add separate media records for language-specific caption tracks when needed. No original research media are included. The homepage mesh is explicitly decorative and contains no simulation values.
+For video, use `type: "video"`, an MP4 under `assets/videos/`, an optional compressed `thumbnail`, and a WebVTT `captions` path when speech is present. Controls, responsive sizing, `preload="none"`, and optional fullscreen are built in. Supply descriptive captions in the relevant language; add separate media records for language-specific caption tracks when needed. No original research media are included. The current engineering visuals are labeled independent computed demonstrations or conceptual geometry, with methods and scientific limitations in `assets/engineering/`. They are not owner research results.
 
 ## Photograph and public CV
 
-Upload an approved photograph to `assets/images/profile/`, then change **one** entry, `profileImage`, in `content/site.json`, to its root-relative URL. Rebuild. The fixed portrait aspect ratio preserves the composition; crop/optimize the image beforehand. The AP monogram is the finished default, not an artificial portrait.
+The current A+ templates use engineering media and an AP monogram; they do not render the reserved `profileImage` configuration. A photograph requires approval of the exact public-safe file and a reviewed template integration. Do not expect changing that configuration alone to display it. Never generate a portrait.
 
 The supplied CV was used only as a source; it is not in the repository. To enable a download, first obtain explicit approval of a sanitized public PDF, put that exact file under `assets/downloads/`, and set `publicCv` in `content/site.json`. The test's private-document-format guard deliberately rejects PDFs by default: update its allowlist to the exact reviewed public path in the same PR. Never broadly allow all PDFs. Web CV information lives in profile/education/publications/awards content; no source document needs publishing.
 
@@ -73,7 +73,7 @@ The supplied CV was used only as a source; it is not in the repository. To enabl
 - Awards: add to `content/awards.json`, with EN/FA title, organization, location, evidence/source, approval, and only known dates/ranks. ASABE rank and year are unspecified and remain null.
 - News: add `{ "id": "unique", "date": "YYYY-MM-DD", "title": {"en": "...", "fa": "..."}, "url": "https://...", "approved": true }` to `content/news.json`. Verified featured-publication dates already populate the timeline. Preserve date precision: do not invent a day for a month-only record.
 - Education: edit `content/education.json`. Dates are intentionally omitted where the source gave none. Profile, doctoral experience, and skills live in `content/profile.json`.
-- Translation: UI copy lives in `content/en.json` and `content/fa.json`; substantive content uses `{ "en": "...", "fa": "..." }`. Keep key parity. Retain the official English name until the owner confirms Persian spelling. Use natural Persian, RTL logical CSS, and LTR islands for original citations/DOIs.
+- Translation: UI copy lives in `content/en.json` and `content/fa.json`; substantive content uses `{ "en": "...", "fa": "..." }`. Keep key parity. Use the confirmed Persian name علی پیرهادی تواندشتی in Persian identity headings while retaining Ali Pirhadi Tavandashti as the official English name. Use natural Persian, RTL logical CSS, and LTR islands for original citations/DOIs.
 - Contact: LinkedIn only until the owner explicitly approves a public email. Social links live in `content/social.json`.
 
 ## SEO, fonts, and review
@@ -84,11 +84,11 @@ Vazirmatn is locally hosted under `assets/fonts/`, licensed under the SIL Open F
 
 Optional audits use isolated development packages: create a private `.local/qa/package.json` and install `lighthouse@12.8.2` and `@axe-core/playwright@4.10.2` there with npm or pnpm. Run `node scripts/audit.mjs` and `node scripts/performance.mjs` with the preview running and a usable Chrome path. `node scripts/check-external.mjs` performs HEAD requests to public links, skipping Scholar; bot restrictions are inconclusive, not broken-link proof. Raw audit results stay ignored; summarize actual measurements in `qa/REPORT.md`.
 
-Before a release: build, run static/browser checks, inspect EN/FA desktop/mobile and both themes, verify external URLs where accessible, review accessibility, inspect every staged file for confidential content, and compare `CNAME` to `main`. Do not stage the surrounding workspace or private research folders. See AGENTS.md for the permanent rules. Optional assets: owner-approved photograph, public CV PDF, scientific media and captions, approved project case studies, confirmed Persian name spelling, and more complete conference/older-paper metadata.
+Before a release: build, run static/browser checks, inspect EN/FA desktop/mobile and both themes, verify external URLs where accessible, review accessibility, inspect every staged file for confidential content, and compare `CNAME` to `main`. Do not stage the surrounding workspace or private research folders. See AGENTS.md for the permanent rules. Optional assets: owner-approved photograph, public CV PDF, scientific media and captions, approved project case studies, and more complete conference/older-paper metadata.
 
 Example Codex requests:
 
 - “Verify this DOI, add it to the correct authorship group with a natural Persian summary, rebuild, and test without deploying.”
-- “Add this approved photo and update only the profileImage configuration, then inspect both language homepages.”
+- “Review how this approved photo could fit the current identity templates; do not publish or change the design without approval.”
 - “Add this public visualization with bilingual captions and source provenance; do not read private research folders.”
 - “Update this award using the attached public certificate; retain null for unknown fields and prepare a review PR.”
