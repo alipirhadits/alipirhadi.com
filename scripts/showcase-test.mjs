@@ -7,6 +7,7 @@ const require=createRequire(import.meta.url),{chromium}=require('playwright');
 const data=JSON.parse(await fs.readFile('content/showcase.json','utf8'));
 assert.deepEqual(Object.keys(data.ui.en).sort(),Object.keys(data.ui.fa).sort());
 for(const item of [...data.extraAssets,...data.cases])for(const [key,value] of Object.entries(item))if(value&&typeof value==='object'&&'en'in value)assert(value.en&&value.fa,`${item.id}: ${key}`);
+for(const prefix of ['', 'fa/'])for(const page of ['', 'research/', 'gallery/']){const html=await fs.readFile(prefix+page+'index.html','utf8');for(const id of ['cfd','fem','civil','transport','experiments','data'])assert.equal((html.match(new RegExp('id="discipline-'+id+'"','g'))||[]).length,1,'Preserve legacy discipline fragment: '+prefix+page+id);}
 const checks=JSON.parse(await fs.readFile('assets/engineering/science/verification.json','utf8'));
 for(const d of data.cases)assert(Number.isFinite(d.metric.path.split('.').reduce((v,k)=>v?.[k],checks)),d.id);
 // Nothing here is an owner project; these records exist only in memory to test gates.
