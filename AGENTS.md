@@ -2,6 +2,15 @@
 
 This repository is a public bilingual engineering portfolio. Read README.md and qa/REPORT.md before editing.
 
+## Permanent reporting protocol
+
+- Do not generate review ZIP archives unless explicitly requested. Do not provide extensive screenshot packages unless explicitly requested. Keep raw evidence, screenshots, traces and logs local and outside tracked public deployment files. Required local quality checks and rendered inspection still apply.
+- Do not paste entire source files or lengthy raw logs. Provide one concise, comprehensive structured final report in the conversation covering: executive summary; implemented changes; problems identified and resolved; changed files; branch and commit identifiers; tests and results; before/after performance metrics when relevant; scientific integrity and confidentiality; deployment status; remaining issues and limitations; recommended next development task; and decisions requiring founder approval.
+- Distinguish verified results from assumptions and untested functionality. Identify the actual tested commit and measurement conditions; do not present historical or laboratory measurements as current production field metrics.
+- Preserve confidentiality and existing release approval requirements. Reporting preferences do not authorize a push, merge or deployment.
+
+## Development requirements
+
 - Keep English at `/` as the default and Persian at `/fa/`, with `lang`, `dir`, canonical, and reciprocal hreflang tags. Change substantive English and Persian copy together in `content/en.json`, `content/fa.json`, and bilingual content fields.
 - Preserve `CNAME` byte for byte, GitHub Pages deployment from `main` root, and `.nojekyll`. Do not change DNS, hosting, deployment source, or access settings. Work on a development branch and prepare a PR; owner reviews before merging.
 - Edit structured content, not generated HTML. Run `node scripts/build.mjs` and commit generated root pages alongside sources. Do not introduce a server runtime or paid dependency.

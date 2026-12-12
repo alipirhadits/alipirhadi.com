@@ -1,4 +1,5 @@
 import fs from 'node:fs/promises';
+import {approvedProject} from './showcase.mjs';
 import path from 'node:path';
 import { engineeringIcon } from './home.mjs';
 import {visualPages} from './visual.mjs';
@@ -27,7 +28,7 @@ for(const lang of ['en','fa']){
  const milestone=()=>[...verified.filter(p=>p.featured&&p.date).map(p=>({date:p.date,title:p.title,url:p.publisherUrl})),...news.filter(n=>n.approved).map(n=>({date:n.date,title:local(n.title),url:n.url}))].sort((a,b)=>b.date.localeCompare(a.date)).slice(0,4).map(n=>`<li><time datetime="${esc(n.date)}">${esc(n.date)}</time><a lang="${/[\u0600-\u06ff]/.test(n.title)?'fa':'en'}" dir="auto" href="${esc(n.url)}">${esc(n.title)} <span aria-hidden="true">↗</span></a></li>`).join('');
  const empty=(title,body)=>`<div class="empty-state"><div class="empty-mark" aria-hidden="true">⌁</div><h2>${title}</h2><p>${body}</p>${link('publications',t.viewPubs,'button')}</div>`;
  const media=m=>`<figure class="media-card">${m.type==='video'?`<video controls preload="none" playsinline ${m.thumbnail?`poster="${esc(m.thumbnail)}"`:''}><source src="${esc(m.src)}" type="video/mp4">${m.captions?`<track kind="captions" src="${esc(m.captions)}" srclang="${lang}" label="${lang}" default>`:''}</video>`:`<img loading="lazy" src="${esc(m.src)}" alt="${esc(local(m.alt))}" width="${m.width||1200}" height="${m.height||800}">`}<figcaption><h3>${esc(local(m.title))}</h3><p>${esc(local(m.description))}</p><button data-fullscreen>${t.galleryOpen}</button></figcaption></figure>`;
- const project=p=>`<article class="project-card"><span class="tag">${esc(local(p.category))}</span><h2>${esc(local(p.title))}</h2><p>${esc(local(p.summary))}</p>${['challenge','methodology','tools','role','results'].filter(k=>p[k]).map(k=>`<p>${esc(local(p[k]))}</p>`).join('')}${(p.media||[]).map(media).join('')}${(p.relatedPublications||[]).map(id=>{const r=verified.find(x=>x.id===id);return r?`<a href="${route(lang,'publications')}#${id}" lang="en" dir="ltr">${esc(r.title)}</a>`:''}).join('')}${p.repository?`<a href="${esc(p.repository)}">GitHub ↗</a>`:''}</article>`;
+ const project=p=>approvedProject(p,{lang,local,esc,media,verified,publicationUrl:route(lang,'publications')});
  const intro=(key)=>heading(t.nav[keys.indexOf(key)],t[key+'Title'],t[key+'Intro']);
  const v=visualPages({lang,t,profile,site,research,verified,projects,gallery,news,local,esc,link,heading,empty,project,media,award,edu,socials});
  const pages={
