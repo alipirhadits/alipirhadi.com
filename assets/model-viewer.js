@@ -54,9 +54,10 @@ export function createViewer(host, model, ui, onFailure) {
   };
   canvas.addEventListener('keydown',event=>{
    if(event.altKey||event.ctrlKey||event.metaKey)return;
+   const key=event.code==='KeyR'?'r':event.key.replace(/[۰-۹]/g,c=>String(c.charCodeAt(0)-0x6f0)).replace(/[٠-٩]/g,c=>String(c.charCodeAt(0)-0x660));
    const map={ArrowLeft:'left',ArrowRight:'right',ArrowUp:'up',ArrowDown:'down','+':'zoom-in','=':'zoom-in','-':'zoom-out','−':'zoom-out',r:'reset',R:'reset'};
-   if(['1','2','3','4'].includes(event.key)){event.preventDefault();preset(['isometric','top','front','side'][Number(event.key)-1]);host.dispatchEvent(new CustomEvent('model-preset',{detail:['isometric','top','front','side'][Number(event.key)-1]}));return}
-   let command=map[event.key];if(!command)return;event.preventDefault();if(event.shiftKey&&event.key.startsWith('Arrow'))command='pan-'+command;action(command);if(command==='reset')host.dispatchEvent(new CustomEvent('model-preset',{detail:'isometric'}));
+   if(['1','2','3','4'].includes(key)){event.preventDefault();preset(['isometric','top','front','side'][Number(key)-1]);host.dispatchEvent(new CustomEvent('model-preset',{detail:['isometric','top','front','side'][Number(key)-1]}));return}
+   let command=map[key];if(!command)return;event.preventDefault();if(event.shiftKey&&key.startsWith('Arrow'))command='pan-'+command;action(command);if(command==='reset')host.dispatchEvent(new CustomEvent('model-preset',{detail:'isometric'}));
   },{signal:abort.signal});
   canvas.addEventListener('webglcontextlost',event=>{event.preventDefault();fail()},{signal:abort.signal});
   document.addEventListener('visibilitychange',()=>{if(document.hidden){cancelAnimationFrame(frame);frame=0}else invalidate()},{signal:abort.signal});
