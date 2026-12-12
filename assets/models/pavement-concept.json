@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "pavement-concept",
+  "classification": "conceptual-geometry",
+  "ownerResearchAsset": false,
+  "approvedForProduction": false,
+  "units": "illustrative-unitless",
+  "coordinateSystem": "right-handed, Y-up; centered adaptation of the existing Z-up illustration",
+  "source": "assets/engineering/science/render.py, conceptual civil assembly, production baseline bc03f8ecd660caa6de089f4b24c667fae566541a",
+  "limitations": "Generic geometry only. No physical design dimensions, loads, solved fields, material properties, computational analysis mesh or owner project geometry. Aggregate decoration is procedural, not a packing calculation. Wireframe shows graphics tessellation only.",
+  "staticFallback": "/assets/engineering/pavement-assembly.webp",
+  "center": [0, 0.95, 0],
+  "layers": [
+    {"id": "foundation", "label": {"en": "Foundation layer", "fa": "لایه بستر"}, "bottom": 0, "top": 0.35, "color": "#a7aaa2"},
+    {"id": "aggregate", "label": {"en": "Aggregate layer", "fa": "لایه سنگدانه‌ای"}, "bottom": 0.38, "top": 0.78, "color": "#84735f"},
+    {"id": "base", "label": {"en": "Intermediate layer", "fa": "لایه میانی"}, "bottom": 0.81, "top": 1.06, "color": "#50626c"},
+    {"id": "surface", "label": {"en": "Surface layer", "fa": "لایه رویه"}, "bottom": 1.09, "top": 1.24, "color": "#243c48"}
+  ],
+  "width": 6,
+  "depth": 3,
+  "wheel": {"id": "wheels", "label": {"en": "Illustrative wheel pair", "fa": "جفت چرخ نمایشی"}, "centers": [[0.1, 1.71, 0.4], [0.1, 1.71, -0.35]], "radius": 0.45, "width": 0.42, "color": "#27343e"},
+  "aggregateDecoration": {"seed": 42, "count": 240, "minRadius": 0.025, "maxRadius": 0.055}
+}

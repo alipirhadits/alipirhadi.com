@@ -1,0 +1,33 @@
+{
+  "package": "three",
+  "version": "0.187.0",
+  "license": "MIT",
+  "tarball": "https://registry.npmjs.org/three/-/three-0.187.0.tgz",
+  "registryIntegrity": "sha512-Qiu7R+Cmh8CstZsY1uJOSWnVlfo7ZtNLV7mF8Jltk3LB3AtDu9cRZlcnRKkAk8Y4z6KKw35z7Y7Urd7jWY8etA==",
+  "archiveSha256": "ff540832ded0cfe919764d24a3d88f3e2a05f23303f876423e4f893841e90728",
+  "buildTool": {
+    "name": "esbuild",
+    "version": "0.28.2",
+    "developmentOnly": true
+  },
+  "modifications": [
+    "OrbitControls bare import resolved locally before bundling.",
+    "Selected public exports bundled, tree-shaken and minified as an ES module."
+  ],
+  "sourceEntry": "export {InstancedMesh,Object3D,MathUtils,WebGLRenderer,Scene,PerspectiveCamera,Color,Group,Mesh,BoxGeometry,CylinderGeometry,IcosahedronGeometry,MeshStandardMaterial,ShadowMaterial,LineBasicMaterial,LineSegments,EdgesGeometry,HemisphereLight,DirectionalLight,PlaneGeometry,Vector3,Box3,PCFShadowMap,ACESFilmicToneMapping} from './three.module.js';\nexport {OrbitControls} from './OrbitControls.js';\n",
+  "command": "esbuild entry.js --bundle --minify --format=esm --target=es2022 --legal-comments=linked --outfile=three-pilot.js",
+  "files": {
+    "LICENSE.txt": {
+      "bytes": 1081,
+      "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+    },
+    "three-pilot.js": {
+      "bytes": 572862,
+      "sha256": "42c1d85dd9f6155db40e3b1538079fd2996a94c8db4b6c7d9e52d4d80715211f"
+    },
+    "three-pilot.js.LEGAL.txt": {
+      "bytes": 92,
+      "sha256": "8507dae269ac0851dec99156da9c6c2fa6b1d672dca9c781340ee0a7f69cb74e"
+    }
+  }
+}
