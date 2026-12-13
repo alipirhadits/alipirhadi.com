@@ -20,7 +20,7 @@ try{for(const lang of ['en','fa']){
  await p.goto(base+prefix+'/gallery/#interactive-pavement');assert.equal(await p.locator('#engineering-model-dialog').count(),0);assert.equal(await p.locator('#discipline-flow-geometry').count(),1);
  for(const figure of await p.locator('[data-visual]').all()){await figure.scrollIntoViewIfNeeded();await figure.locator('img').evaluate(i=>i.decode());const image=await figure.locator('img').boundingBox(),control=await figure.locator('.view-icon').boundingBox();assert(control.y>=image.y+image.height-1,'Inspection control must never cover the scientific image or legend');}
  const sources=await p.locator('.scientific-gallery img').evaluateAll(xs=>xs.map(x=>x.getAttribute('src')));assert.equal(sources.length,new Set(sources).size);
- await p.locator('#interactive-pavement a').click();assert.equal(new URL(p.url()).pathname,prefix+'/lab/');assert.equal(await p.locator('#engineering-model-dialog').count(),1);
+ await p.locator('#interactive-pavement a').click();await p.locator('#engineering-model-dialog').waitFor({state:'attached'});assert.equal(new URL(p.url()).pathname,prefix+'/lab/');assert.equal(await p.locator('#engineering-model-dialog').count(),1);
  assert(!requests.some(url=>/vendor\/three|model-viewer\.js|models\/pavement/.test(url)),'No runtime before request, including Lab landing');
  await p.locator('[data-model-open]').click();await p.waitForFunction(()=>document.querySelector('.model-stage').dataset.state==='ready');
  assert(requests.some(url=>url.includes('/vendor/three/')));await p.locator('.model-close').click();await p.waitForFunction(()=>document.querySelector('.model-stage').dataset.state==='closed'&&!document.querySelector('canvas'));
