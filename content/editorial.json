@@ -1,0 +1,274 @@
+{
+  "en": {
+    "engineering": "Engineering",
+    "lab": "Interactive Lab",
+    "research": "Research",
+    "home": "Home",
+    "about": "About",
+    "publications": "Publications",
+    "focus": "Models informed by physics. Research grounded in evidence.",
+    "focusText": "My work connects airflow and transport in porous materials, pavement mechanics, and the careful evaluation of engineering data.",
+    "selected": "Published investigations",
+    "selectedNote": "Three selected first-author publications. The papers, rather than the demonstration imagery, document the research.",
+    "readPaper": "Read publication",
+    "allResearch": "Explore the research",
+    "capabilities": "An interdisciplinary toolkit",
+    "capabilityNote": "CFD, finite element methods, experimental characterization, and scientific computing connect these investigations.",
+    "labTitle": "Explore how a model is built.",
+    "labNote": "Rotate a conceptual pavement assembly, inspect its components, and switch between geometry and wireframe. A visual model, with explicit scientific boundaries.",
+    "openLab": "Enter the Interactive Lab",
+    "recognition": "Research recognition",
+    "recognitionLink": "Recognition & context",
+    "contact": "Continue the conversation.",
+    "contactNote": "Research conversations and professional connections.",
+    "contactAction": "Connect on LinkedIn",
+    "researchTitle": "Questions, methods, evidence.",
+    "researchIntro": "A research perspective spanning transport phenomena, infrastructure, measurement, and prediction. Verified first-author publications provide the evidence for each theme.",
+    "problem": "Research question",
+    "principles": "Physical basis",
+    "method": "Methodological approach",
+    "evidence": "Published evidence",
+    "limits": "Scope & limitations",
+    "researchBoundary": "These are thematic readings of the publication record, not new findings or claims of an individual role. Paper figures, private geometries and unpublished results are not reproduced.",
+    "themes": [
+      {
+        "id": "flow-transport",
+        "anchors": [
+          "cfd",
+          "transport"
+        ],
+        "title": "Flow through complex materials",
+        "problem": "How can measured material properties inform models of ventilated storage?",
+        "principles": "Conservation of mass, momentum and energy; transport through porous media.",
+        "method": "Experimental material characterization and comparison with porous-media CFD, as described in the linked publications.",
+        "limits": "The scope and validation conditions belong to each publication. The generic potential-flow animation elsewhere on this site is not a result from these papers.",
+        "publications": [
+          "porous-media",
+          "shelled-peanuts"
+        ]
+      },
+      {
+        "id": "mechanics",
+        "anchors": [
+          "fem",
+          "civil"
+        ],
+        "title": "Materials, loads, infrastructure",
+        "problem": "How do pavement design parameters and material choices affect engineering response?",
+        "principles": "Continuum mechanics, pavement response and rheological behavior.",
+        "method": "Analytical and finite element comparisons for concrete pavements; published investigation of modified asphalt binders.",
+        "limits": "The pavement study and binder study address different systems. The conceptual multilayer viewer is not an analyzed pavement design or an ABAQUS result.",
+        "publications": [
+          "pavement-fem",
+          "asphalt-rheology"
+        ]
+      },
+      {
+        "id": "measurement",
+        "anchors": [
+          "experiments"
+        ],
+        "title": "Measure first. Then compare.",
+        "problem": "Which material inputs and measurements support a defensible model?",
+        "principles": "Material characterization and comparison of predicted behavior with measurements.",
+        "method": "The first-author studies connect physical and thermal properties with CFD comparisons. Consult each paper for its experimental protocol.",
+        "limits": "No private apparatus, sensor maps or measurement data are displayed. The archive's generic fixture is a conceptual illustration.",
+        "publications": [
+          "shelled-peanuts",
+          "porous-media"
+        ]
+      },
+      {
+        "id": "prediction",
+        "anchors": [
+          "data"
+        ],
+        "title": "Prediction with temporal discipline",
+        "problem": "How should multi-sensor forecasts be evaluated without information leaking across time?",
+        "principles": "Time-series evaluation and explicit separation of training and assessment.",
+        "method": "Leakage-controlled forecasting and rule-defined advisory screening, within the documented warehouse microclimate study.",
+        "limits": "Advisory screening is not a guarantee of operational performance. No confidential sensor locations, data or code are shared.",
+        "publications": [
+          "warehouse-forecasting"
+        ]
+      }
+    ],
+    "engineeringTitle": "From a question to an engineering study.",
+    "engineeringIntro": "A portfolio organized around traceable methods, documented contributions, and approved evidence.",
+    "ownerNote": "The published research is the current public record. Standalone owner project case studies await approval of their exact roles, figures and results.",
+    "workflowTitle": "An engineering workflow",
+    "workflow": [
+      "Define the physical question",
+      "Represent the material and boundary conditions",
+      "Compare models, methods and measurements",
+      "State assumptions, checks and limitations"
+    ],
+    "engineeringReading": "Start with the published work",
+    "demonstrations": "Methods you can inspect",
+    "demonstrationNote": "Independent numerical examples explain methods. They are not owner projects or results from the publications.",
+    "archive": "Browse the scientific media archive",
+    "archiveIntro": "A curated collection of independently computed fields, conceptual geometry and numerical checks. Each item retains its method, original image and limitations.",
+    "archiveTitle": "Scientific media, with context.",
+    "modelLink": "Open this model in the Interactive Lab",
+    "modelArchiveNote": "One canonical interactive viewer. This archive entry links to its workspace.",
+    "labPageTitle": "A workspace for engineering geometry.",
+    "labIntro": "Explore one complete conceptual model. Controls are on demand; the static image and scientific description remain available without graphics support.",
+    "labGuide": "Observe the assembly",
+    "labGuideText": "Start with an isometric view. Hide individual layers, inspect the wireframe and return to the original camera. Keyboard, touch and fullscreen controls are available inside the viewer.",
+    "labBoundary": "Conceptual geometry only. No stress, displacement, pressure or other numerical field is represented. The wireframe is display geometry, not a computational mesh.",
+    "labArchive": "Looking for computed fields?",
+    "labArchiveText": "The archive contains static numerical demonstrations with reproducible methods and verification records. They are separate from this conceptual model.",
+    "aboutLabel": "Background & approach",
+    "aboutTitle": "Engineering, through more than one lens.",
+    "aboutIntro": "Civil and transportation foundations. Doctoral research connecting computation, characterization and data.",
+    "approach": "A working principle",
+    "background": "Education & formation",
+    "experience": "Current research & methods",
+    "aboutLinks": "Explore the record",
+    "awardsTitle": "Recognition in context.",
+    "awardsIntro": "Verified professional recognition, presented with the available details.",
+    "contactTitle": "Good research starts with a conversation.",
+    "contactIntro": "For research discussions and professional connections, LinkedIn is the approved public contact channel.",
+    "footer": "A personal engineering & research portfolio.",
+    "allSections": "Explore the website",
+    "publicationsTitle": "The published record.",
+    "cvTitle": "Education, experience, research.",
+    "portraitNote": "A portrait can be added here when an owner-approved photograph is available."
+  },
+  "fa": {
+    "engineering": "مهندسی",
+    "lab": "آزمایشگاه تعاملی",
+    "research": "پژوهش",
+    "home": "خانه",
+    "about": "درباره من",
+    "publications": "انتشارات",
+    "focus": "مدل‌سازی بر پایه فیزیک؛ پژوهش بر پایه شواهد.",
+    "focusText": "پژوهش من، جریان هوا و انتقال در مواد متخلخل، مکانیک روسازی و ارزیابی دقیق داده‌های مهندسی را به هم پیوند می‌دهد.",
+    "selected": "پژوهش‌های منتشرشده",
+    "selectedNote": "سه مقاله منتخب با نویسندگی اول؛ مستند پژوهش، خود مقاله‌ها هستند، نه تصاویر نمایشی.",
+    "readPaper": "مطالعه مقاله",
+    "allResearch": "کاوش در پژوهش‌ها",
+    "capabilities": "ابزارهایی از چند حوزه مهندسی",
+    "capabilityNote": "دینامیک سیالات محاسباتی، اجزای محدود، مشخصه‌یابی تجربی و محاسبات علمی، این پژوهش‌ها را به هم مرتبط می‌کنند.",
+    "labTitle": "ساختار یک مدل را از نزدیک ببینید.",
+    "labNote": "مدل مفهومی روسازی را بچرخانید، اجزای آن را بررسی کنید و میان نمایش هندسه و خطوط جابه‌جا شوید؛ مدلی دیداری با مرزهای علمی روشن.",
+    "openLab": "ورود به آزمایشگاه تعاملی",
+    "recognition": "تقدیر پژوهشی",
+    "recognitionLink": "افتخارات و زمینه آن‌ها",
+    "contact": "گفت‌وگو را ادامه دهیم.",
+    "contactNote": "برای گفت‌وگوهای پژوهشی و ارتباط حرفه‌ای.",
+    "contactAction": "ارتباط از طریق لینکدین",
+    "researchTitle": "پرسش، روش، شواهد.",
+    "researchIntro": "نگاهی پژوهشی به پدیده‌های انتقال، زیرساخت، اندازه‌گیری و پیش‌بینی. مقاله‌های تأییدشده با نویسندگی اول، پشتوانه هر محور هستند.",
+    "problem": "پرسش پژوهشی",
+    "principles": "مبنای فیزیکی",
+    "method": "رویکرد روش‌شناختی",
+    "evidence": "شواهد منتشرشده",
+    "limits": "دامنه و محدودیت‌ها",
+    "researchBoundary": "این محورها خوانشی موضوعی از کارنامه انتشارات هستند، نه یافته جدید یا ادعای نقش فردی. تصاویر مقاله‌ها، هندسه خصوصی و نتایج منتشرنشده بازنشر نمی‌شوند.",
+    "themes": [
+      {
+        "id": "flow-transport",
+        "anchors": [
+          "cfd",
+          "transport"
+        ],
+        "title": "جریان در مواد پیچیده",
+        "problem": "خواص اندازه‌گیری‌شده مواد چگونه می‌توانند به مدل‌سازی انبار دارای تهویه کمک کنند؟",
+        "principles": "بقای جرم، مومنتوم و انرژی؛ انتقال در محیط متخلخل.",
+        "method": "مشخصه‌یابی تجربی مواد و مقایسه با CFD محیط متخلخل، مطابق روش‌های شرح‌داده‌شده در مقاله‌های مرتبط.",
+        "limits": "دامنه و شرایط اعتبارسنجی به هر مقاله مربوط است. پویانمایی عمومی جریان پتانسیل در بخش‌های دیگر سایت، نتیجه این مقاله‌ها نیست.",
+        "publications": [
+          "porous-media",
+          "shelled-peanuts"
+        ]
+      },
+      {
+        "id": "mechanics",
+        "anchors": [
+          "fem",
+          "civil"
+        ],
+        "title": "مصالح، بارگذاری و زیرساخت",
+        "problem": "پارامترهای طراحی روسازی و انتخاب مصالح چه اثری بر پاسخ مهندسی دارند؟",
+        "principles": "مکانیک محیط پیوسته، پاسخ روسازی و رفتار رئولوژیکی.",
+        "method": "مقایسه روش تحلیلی و اجزای محدود برای روسازی بتنی؛ بررسی منتشرشده قیرهای اصلاح‌شده.",
+        "limits": "مطالعه روسازی و مطالعه قیر به سامانه‌های متفاوت مربوط‌اند. نمایشگر مفهومی لایه‌ها، طراحی تحلیل‌شده روسازی یا خروجی ABAQUS نیست.",
+        "publications": [
+          "pavement-fem",
+          "asphalt-rheology"
+        ]
+      },
+      {
+        "id": "measurement",
+        "anchors": [
+          "experiments"
+        ],
+        "title": "ابتدا اندازه‌گیری؛ سپس مقایسه.",
+        "problem": "کدام ورودی‌های مصالح و اندازه‌گیری‌ها، پشتوانه یک مدل قابل دفاع هستند؟",
+        "principles": "مشخصه‌یابی مواد و مقایسه رفتار پیش‌بینی‌شده با اندازه‌گیری‌ها.",
+        "method": "مطالعات با نویسندگی اول، خواص فیزیکی و حرارتی را با مقایسه‌های CFD پیوند می‌دهند. پروتکل آزمایش در هر مقاله شرح داده شده است.",
+        "limits": "تجهیزات خصوصی، نقشه حسگرها یا داده اندازه‌گیری نمایش داده نمی‌شود. دستگاه عمومی در بایگانی، تصویری مفهومی است.",
+        "publications": [
+          "shelled-peanuts",
+          "porous-media"
+        ]
+      },
+      {
+        "id": "prediction",
+        "anchors": [
+          "data"
+        ],
+        "title": "پیش‌بینی با انضباط زمانی",
+        "problem": "پیش‌بینی‌های چندحسگری را چگونه می‌توان بدون نشت اطلاعات در زمان ارزیابی کرد؟",
+        "principles": "ارزیابی سری زمانی و جداسازی روشن داده‌های آموزش و ارزیابی.",
+        "method": "پیش‌بینی با کنترل نشت زمانی و غربالگری شرایط بر پایه قواعد، در محدوده مطالعه مستند ریزاقلیم انبار.",
+        "limits": "غربالگری شرایط، تضمین عملکرد عملیاتی نیست. موقعیت حسگرها، داده و کد محرمانه منتشر نمی‌شود.",
+        "publications": [
+          "warehouse-forecasting"
+        ]
+      }
+    ],
+    "engineeringTitle": "از پرسش تا مطالعه مهندسی.",
+    "engineeringIntro": "ساختاری برای معرفی روش‌های قابل پیگیری، نقش‌های مستند و شواهد تأییدشده.",
+    "ownerNote": "مقاله‌های منتشرشده، کارنامه عمومی فعلی هستند. معرفی مستقل پروژه‌های صاحب سایت، به تأیید نقش‌ها، تصاویر و نتایج دقیق آن‌ها نیاز دارد.",
+    "workflowTitle": "یک مسیر در تحلیل مهندسی",
+    "workflow": [
+      "تعریف پرسش فیزیکی",
+      "بازنمایی ماده و شرایط مرزی",
+      "مقایسه مدل‌ها، روش‌ها و اندازه‌گیری‌ها",
+      "بیان فرض‌ها، بررسی صحت و محدودیت‌ها"
+    ],
+    "engineeringReading": "از مقاله‌های منتشرشده آغاز کنید",
+    "demonstrations": "روش‌هایی که می‌توان بررسی کرد",
+    "demonstrationNote": "نمونه‌های عددی مستقل برای توضیح روش‌ها هستند؛ نه پروژه صاحب سایت و نه نتیجه مقاله‌ها.",
+    "archive": "مرور بایگانی رسانه‌های علمی",
+    "archiveIntro": "مجموعه‌ای گزیده از میدان‌های محاسبه‌شده مستقل، هندسه مفهومی و بررسی‌های صحت عددی. روش، تصویر اصلی و محدودیت‌های هر اثر در دسترس است.",
+    "archiveTitle": "رسانه علمی، همراه با زمینه.",
+    "modelLink": "باز کردن مدل در آزمایشگاه تعاملی",
+    "modelArchiveNote": "یک نمایشگر تعاملی مرجع؛ این مدخل بایگانی به فضای کاری آن پیوند می‌دهد.",
+    "labPageTitle": "فضای کاری برای هندسه مهندسی.",
+    "labIntro": "یک مدل مفهومی کامل را بررسی کنید. ابزارها با درخواست شما فعال می‌شوند؛ تصویر ثابت و توضیح علمی، بدون پشتیبانی گرافیکی نیز در دسترس می‌مانند.",
+    "labGuide": "ساختار لایه‌ها را بررسی کنید",
+    "labGuideText": "از نمای ایزومتریک آغاز کنید، لایه‌ها را جداگانه پنهان کنید، خطوط هندسه را ببینید و دوربین را به حالت اولیه بازگردانید. کنترل صفحه‌کلید، لمس و تمام‌صفحه در نمایشگر موجود است.",
+    "labBoundary": "فقط هندسه مفهومی؛ هیچ میدان عددی تنش، جابه‌جایی یا فشار نمایش داده نمی‌شود. خطوط، هندسه نمایشی هستند و شبکه محاسباتی نیستند.",
+    "labArchive": "به دنبال میدان‌های محاسبه‌شده هستید؟",
+    "labArchiveText": "بایگانی، نمونه‌های عددی ثابت را با روش بازتولیدپذیر و مستندات بررسی صحت نگهداری می‌کند. آن‌ها از این مدل مفهومی جدا هستند.",
+    "aboutLabel": "پیشینه و رویکرد",
+    "aboutTitle": "مهندسی از چند دریچه.",
+    "aboutIntro": "ریشه در عمران و حمل‌ونقل؛ پژوهش دکتری در پیوند محاسبات، مشخصه‌یابی و داده.",
+    "approach": "یک اصل کاری",
+    "background": "تحصیلات و شکل‌گیری مسیر",
+    "experience": "پژوهش کنونی و روش‌ها",
+    "aboutLinks": "کارنامه را ببینید",
+    "awardsTitle": "افتخارات در زمینه واقعی خود.",
+    "awardsIntro": "تقدیر حرفه‌ای تأییدشده، همراه با جزئیات موجود.",
+    "contactTitle": "پژوهش خوب با گفت‌وگو آغاز می‌شود.",
+    "contactIntro": "برای گفت‌وگوهای پژوهشی و ارتباط حرفه‌ای، لینکدین راه ارتباط عمومی تأییدشده است.",
+    "footer": "وب‌سایت شخصی مهندسی و پژوهش.",
+    "allSections": "کاوش در وب‌سایت",
+    "publicationsTitle": "کارنامه منتشرشده.",
+    "cvTitle": "تحصیلات، تجربه، پژوهش.",
+    "portraitNote": "پس از تأیید عکس توسط صاحب سایت، می‌توان پرتره را در این بخش قرار داد."
+  }
+}

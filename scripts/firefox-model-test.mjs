@@ -13,7 +13,7 @@ try{
  const key=async value=>send('input.performActions',{context,actions:[{type:'key',id:'keyboard',actions:[{type:'keyDown',value},{type:'keyUp',value}]}]});
  const image=async()=>{const r=await send('browsingContext.captureScreenshot',{context,origin:'viewport'});return r.data};
  for(const lang of['en','fa'])for(const[device,width,height]of[['desktop',1440,1000],['mobile',390,844]])for(const theme of['light','dark']){
-  await send('browsingContext.setViewport',{context,viewport:{width,height},devicePixelRatio:1});await send('browsingContext.navigate',{context,url:(process.env.PREVIEW_URL||'http://127.0.0.1:4187')+'/'+(lang==='fa'?'fa/':'')+'gallery/',wait:'complete'});
+  await send('browsingContext.setViewport',{context,viewport:{width,height},devicePixelRatio:1});await send('browsingContext.navigate',{context,url:(process.env.PREVIEW_URL||'http://127.0.0.1:4187')+'/'+(lang==='fa'?'fa/':'')+'lab/',wait:'complete'});
   await evaluate(`document.documentElement.dataset.theme='${theme}';document.fonts.ready.then(()=>true)`);
   const state=await evaluate(`(async()=>{document.querySelector('[data-model-open]').click();const start=Date.now();while(!['ready','fallback'].includes(document.querySelector('.model-stage').dataset.state)&&Date.now()-start<20000)await new Promise(r=>setTimeout(r,50));return document.querySelector('.model-stage').dataset.state})()`);
   const row={lang,device,theme,state};result.cases.push(row);assert.equal(state,'ready','Native Firefox must render the model, not merely its fallback');

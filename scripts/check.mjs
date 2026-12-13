@@ -1,6 +1,6 @@
 import fs from 'node:fs/promises';import path from 'node:path';import assert from 'node:assert/strict';
 const root=path.resolve(import.meta.dirname,'..');process.chdir(root);
-const keys=['','about/','research/','publications/','projects/','gallery/','awards/','cv/','contact/'];
+const keys=['','about/','research/','publications/','projects/','gallery/','awards/','cv/','contact/','lab/'];
 const files=[...keys.map(k=>k+'index.html'),...keys.map(k=>'fa/'+k+'index.html'),'404.html','fa/404.html'];
 const exists=async p=>!!(await fs.stat(p).catch(()=>null));
 let links=0;

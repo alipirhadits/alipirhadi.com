@@ -8,7 +8,8 @@
     "Gallery",
     "Awards",
     "CV",
-    "Contact"
+    "Contact",
+    "Interactive Lab"
   ],
   "eyebrow": "COMPUTATIONAL ENGINEERING & RESEARCH",
   "heroA": "Understanding physics.",
@@ -22,7 +23,7 @@
   "researchIntro": "A connected approach to understanding flow, materials, structures, and data.",
   "aboutTitle": "Engineering across disciplines.",
   "aboutIntro": "From civil infrastructure to computational and experimental research.",
-  "publicationsTitle": "Research, in the record.",
+  "publicationsTitle": "The published record.",
   "publicationsIntro": "First-author work takes the lead. Collaborative publications and preprints are listed separately.",
   "projectsTitle": "Engineering in practice.",
   "projectsIntro": "A space for public engineering studies, software, and reproducible work.",
@@ -34,7 +35,7 @@
   "galleryEmptyBody": "Approved figures, experimental photographs, and animations will be shared here alongside their scientific context. Explore the publications for the current research record.",
   "awardsTitle": "Recognition & milestones.",
   "awardsIntro": "Professional recognition and academic development.",
-  "cvTitle": "An interdisciplinary foundation.",
+  "cvTitle": "Education, experience, research.",
   "cvIntro": "Education, doctoral research, methods, and selected scholarly work.",
   "contactTitle": "Let’s connect.",
   "contactIntro": "For research conversations and professional connections, reach me on LinkedIn.",
@@ -74,7 +75,7 @@
   "theme": "Switch color theme",
   "monogram": "AP monogram",
   "decorative": "Decorative mesh · not research data",
-  "footer": "Physics. Evidence. Engineering.",
+  "footer": "A personal engineering & research portfolio.",
   "copyright": "Ali Pirhadi Tavandashti",
   "cvNote": "A downloadable public CV will be available after review.",
   "viewCv": "View web CV",
@@ -122,5 +123,7 @@
   "featuredProjects": "Selected engineering projects",
   "featuredMedia": "Scientific perspectives",
   "recognitionTitle": "Research, recognized.",
-  "milestonesTitle": "Professional milestones"
+  "milestonesTitle": "Professional milestones",
+  "labIntro": "Explore one complete conceptual model. Controls are on demand; the static image and scientific description remain available without graphics support.",
+  "labTitle": "A workspace for engineering geometry."
 }
