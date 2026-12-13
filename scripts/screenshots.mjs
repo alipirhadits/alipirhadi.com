@@ -7,7 +7,7 @@ const browser=await chromium.launch({headless:true,...(process.env.CHROME_PATH?{
 const context=await browser.newContext({deviceScaleFactor:1}),page=await context.newPage();
 await page.emulateMedia({reducedMotion:'reduce'});
 const paths=[];
-async function settle(){await page.evaluate(async()=>{for(const image of document.images)image.loading='eager';await document.fonts.ready;await Promise.all([...document.images].map(image=>image.decode().catch(()=>{})));await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)))});}
+async function settle(){await page.evaluate(async()=>{document.querySelectorAll('.page-home .publications,.page-home .engineering,.page-home .lab-invitation,.page-home .home-closing').forEach(e=>e.style.contentVisibility='visible');for(const image of document.images)image.loading='eager';await document.fonts.ready;await Promise.all([...document.images].map(image=>image.decode().catch(()=>{})));await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)))});}
 async function shot(name,fullPage=false){const path=`qa/screenshots/${name}.png`;await page.screenshot({path,fullPage});paths.push(path)}
 try {
   for(const lang of ['en','fa'])for(const [device,width,height] of [['desktop',1440,1000],['mobile',390,844]]){

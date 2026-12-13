@@ -54,7 +54,10 @@ Never turn a generic demonstration into an owner project record.
 spacing, English system typography and locally hosted Vazirmatn for Persian. It
 replaces the old layered prototype overrides. Preserve native RTL flow, explicit
 LTR bibliographic islands, visible focus, underlined text links, no-script navigation,
-reduced-motion behavior and explicit print colors in both saved themes.
+reduced-motion behavior and explicit print colors in both saved themes. Below-fold
+homepage sections retain the production `content-visibility: auto` optimization
+where supported; print always renders them. Full-page capture tools must scroll
+through these sections or temporarily request visible content before capture.
 
 Use editorial chapters for research, citations for published evidence, the engineering
 directory for methods and the archive grid for media. Do not reuse one image/card
