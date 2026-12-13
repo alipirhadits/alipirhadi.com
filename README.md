@@ -12,6 +12,8 @@ A bilingual static portfolio for [alipirhadi.com](https://alipirhadi.com), with 
 - `assets/site.css`: responsive light/dark design, RTL, focus states, print layout, reduced motion.
 - `assets/site.js`: progressively enhanced search/filters/sort, theme, mobile menu, optional media fullscreen.
 - `assets/theme.js`: persisted theme before first paint. Default is light; an explicit saved preference is retained.
+- `scripts/signature.mjs` and `content/signature.json`: approved Signature C homepage composition, reusable classified scientific figures, and paired English/Persian captions. `scripts/editorial.mjs` retains the distinct internal-page layouts and public approval gates.
+- The shared tokens at the start of `assets/site.css` define the approved blue surfaces, section gradients, cyan links and selective orange action. Both supported themes use blue surfaces; dark lowers luminance. Scientific images, legends and colour maps are displayed without recolouring or cropping. Replace demonstration assets only through the existing provenance and owner-approval workflow.
 - Root `index.html`, section directories, and `fa/`: generated pages; content remains readable without JavaScript.
 - `content/verification-queue.json`: incomplete bibliographic records, excluded from rendered pages and totals. This is public metadata only, never a place for confidential notes.
 - `qa/REPORT.md`: measured checks and limitations. Screenshots and machine results are local ignored files; do not commit them without reviewing all pixels for private material.

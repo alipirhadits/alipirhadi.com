@@ -1,23 +1,100 @@
 {
-  "version": 1,
+  "version": 2,
   "rules": {
-    "homepageLargeImages": 1,
-    "researchUsesDemonstrationFigures": false,
-    "engineeringUsesDemonstrationFigures": false,
+    "homepageLargeImages": 3,
+    "researchUsesDemonstrationFigures": true,
+    "engineeringUsesDemonstrationFigures": true,
     "canonicalInteractiveRoute": "/lab/",
     "legacyInteractiveLink": "/gallery/#interactive-pavement",
     "samePageArchiveDuplicateImages": false,
-    "ownerResultsRequireExactAssetApproval": true
+    "ownerResultsRequireExactAssetApproval": true,
+    "demonstrationFiguresRequireClassification": true,
+    "demonstrationFiguresArePublicationResults": false
   },
   "assets": [
-    {"asset":"flow-hero", "primary":"home", "classification":"independent-computed", "secondary":["gallery: temporal replay thumbnail; same solution, not a separate study"], "notes":"Full 2D potential-flow legend retained; 3D extrusion is display only."},
-    {"asset":"flow-section", "primary":"gallery", "classification":"independent-computed", "secondary":[], "notes":"Section view of the same potential-flow demonstration."},
-    {"asset":"fem-stress", "primary":"gallery", "classification":"independent-computed", "secondary":[], "notes":"Plane-stress demonstration; deformation magnified 2000 times; not owner research."},
-    {"asset":"pavement-assembly", "primary":"lab", "classification":"conceptual", "secondary":["gallery: linked archive thumbnail of the same assembly"], "notes":"One canonical viewer. Wireframe is not a computational mesh."},
-    {"asset":"thermal-field", "primary":"gallery", "classification":"independent-computed", "secondary":[], "notes":"Steady 2D dimensionless conduction; legend unchanged."},
-    {"asset":"porous-geometry", "primary":"gallery", "classification":"conceptual", "secondary":[], "notes":"Generic grains; no packing or permeability simulation."},
-    {"asset":"experimental-fixture", "primary":"gallery", "classification":"conceptual", "secondary":[], "notes":"Not actual owner equipment or a sensor arrangement."},
-    {"asset":"verification-plot", "primary":"gallery", "classification":"numerical-verification", "secondary":[], "notes":"Analytical/numerical comparison; not an experiment or AI result."},
-    {"asset":"flow-tracers", "primary":"home: on-demand motion", "classification":"independent-computed", "secondary":["gallery: inspectable replay with downloads"], "notes":"Playback time is not physical time; not transient 3D CFD."}
+    {
+      "asset": "flow-hero",
+      "primary": "home",
+      "classification": "independent-computed",
+      "secondary": [
+        "gallery: temporal replay thumbnail; same solution, not a separate study"
+      ],
+      "notes": "Full 2D potential-flow legend retained; 3D extrusion is display only."
+    },
+    {
+      "asset": "flow-section",
+      "primary": "gallery",
+      "classification": "independent-computed",
+      "secondary": [
+        "engineering: potential-flow method illustration"
+      ],
+      "notes": "Section view of the same potential-flow demonstration."
+    },
+    {
+      "asset": "fem-stress",
+      "primary": "gallery",
+      "classification": "independent-computed",
+      "secondary": [
+        "home: mechanics capability illustration",
+        "research: independent method illustration, not cited paper results",
+        "engineering: independent plate demonstration"
+      ],
+      "notes": "Plane-stress demonstration; deformation magnified 2000 times; not owner research."
+    },
+    {
+      "asset": "pavement-assembly",
+      "primary": "lab",
+      "classification": "conceptual",
+      "secondary": [
+        "home: conceptual geometry invitation",
+        "gallery: linked archive thumbnail of the same assembly"
+      ],
+      "notes": "One canonical viewer. Wireframe is not a computational mesh."
+    },
+    {
+      "asset": "thermal-field",
+      "primary": "gallery",
+      "classification": "independent-computed",
+      "secondary": [
+        "engineering: layered conduction method illustration"
+      ],
+      "notes": "Steady 2D dimensionless conduction; legend unchanged."
+    },
+    {
+      "asset": "porous-geometry",
+      "primary": "gallery",
+      "classification": "conceptual",
+      "secondary": [
+        "research: conceptual porous-media method illustration"
+      ],
+      "notes": "Generic grains; no packing or permeability simulation."
+    },
+    {
+      "asset": "experimental-fixture",
+      "primary": "gallery",
+      "classification": "conceptual",
+      "secondary": [
+        "research: conceptual measurement-method illustration"
+      ],
+      "notes": "Not actual owner equipment or a sensor arrangement."
+    },
+    {
+      "asset": "verification-plot",
+      "primary": "gallery",
+      "classification": "numerical-verification",
+      "secondary": [
+        "research: independent verification illustration, not measured or predicted warehouse data"
+      ],
+      "notes": "Analytical/numerical comparison; not an experiment or AI result."
+    },
+    {
+      "asset": "flow-tracers",
+      "primary": "home: on-demand motion",
+      "classification": "independent-computed",
+      "secondary": [
+        "gallery: inspectable replay with downloads"
+      ],
+      "notes": "Playback time is not physical time; not transient 3D CFD."
+    }
   ]
 }

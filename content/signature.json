@@ -1,0 +1,36 @@
+{
+  "en": {
+    "identity": "Computational engineering & research",
+    "selected": "Selected published research",
+    "capabilities": "Engineering capabilities",
+    "inspect": "Inspect the geometry.",
+    "explore": "Explore research",
+    "all": "All publications",
+    "evidence": "The publications document the research. The independent visuals illustrate methods; they are not figures or results from these papers.",
+    "heroNote": "Independent numerical demonstration · steady 2D potential flow, extruded for display. Not an ANSYS Fluent result.",
+    "femNote": "Independent plane-stress demonstration · 4,282 nodes / 8,200 CST elements · deformation ×2,000. Not an ABAQUS result.",
+    "labNote": "Conceptual geometry · illustrative and unitless. No solved stress or displacement fields.",
+    "labText": "Explore a conceptual multilayer pavement assembly. Rotate the geometry, inspect individual components and switch to wireframe.",
+    "openLab": "Explore the interactive model",
+    "read": "Read the paper",
+    "original": "Original image & scientific methods",
+    "figureBoundary": "Method illustration only; not a figure or result from the cited owner research."
+  },
+  "fa": {
+    "identity": "مهندسی محاسباتی و پژوهش",
+    "selected": "پژوهش‌های منتشرشده منتخب",
+    "capabilities": "توانمندی‌های مهندسی",
+    "inspect": "هندسه را از نزدیک بررسی کنید.",
+    "explore": "کاوش در پژوهش‌ها",
+    "all": "همه انتشارات",
+    "evidence": "مستند پژوهش، مقاله‌های منتشرشده هستند. تصاویر مستقل برای توضیح روش‌ها هستند و تصویر یا نتیجه این مقاله‌ها نیستند.",
+    "heroNote": "نمونه عددی مستقل · جریان پتانسیل دوبعدی پایا با امتداد هندسه برای نمایش؛ خروجی ANSYS Fluent نیست.",
+    "femNote": "نمونه مستقل تنش صفحه‌ای · ۴۲۸۲ گره و ۸۲۰۰ المان CST · بزرگ‌نمایی تغییرشکل ۲۰۰۰ برابر؛ خروجی ABAQUS نیست.",
+    "labNote": "هندسه مفهومی و بدون واحد؛ هیچ میدان حل‌شده تنش یا جابه‌جایی نمایش داده نمی‌شود.",
+    "labText": "چیدمان مفهومی روسازی چندلایه را بررسی کنید؛ هندسه را بچرخانید، اجزا را جداگانه ببینید و میان نمایش هندسه و خطوط جابه‌جا شوید.",
+    "openLab": "بررسی مدل تعاملی",
+    "read": "مطالعه مقاله",
+    "original": "تصویر اصلی و روش‌های علمی",
+    "figureBoundary": "تصویر صرفاً برای توضیح روش است و تصویر یا نتیجه پژوهش ارجاع‌شده مالک نیست."
+  }
+}
