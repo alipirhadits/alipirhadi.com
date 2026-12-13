@@ -1,6 +1,6 @@
 # AP Engineering editorial system
 
-This is a personal engineering and research portfolio. AP is its compact mark;
+This is a personal engineering and research portfolio. The header and footer omit the AP wordmark;
 Ali Pirhadi Tavandashti and علی پیرهادی تواندشتی remain the official identities.
 No consultancy, laboratory staffing, clients or commercial results are implied.
 
@@ -21,8 +21,10 @@ No consultancy, laboratory staffing, clients or commercial results are implied.
 - About presents the narrative and formation; CV remains a printable record;
   Awards supplies the available recognition context; Contact uses approved links only.
 
-The six primary navigation destinations are Home, Research, Engineering, Interactive
-Lab, Publications and About. Every pre-existing route remains in the footer.
+The eight primary navigation destinations are Home, Research, Engineering, Interactive
+Lab, Publications, About, Gallery and Contact. CV and Awards remain accessible through
+contextual links on About. The footer contains only the localized portfolio description
+and copyright; it has no duplicate navigation menu.
 The existing `/gallery/#interactive-pavement` entry links to the canonical Lab.
 Legacy discipline and demonstration fragments remain available. Demonstration
 fragments on Research and Projects link to their classified archive entries.
