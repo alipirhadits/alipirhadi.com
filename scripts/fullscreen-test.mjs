@@ -48,7 +48,7 @@ if(process.argv[1]&&pathToFileURL(process.argv[1]).href===import.meta.url){
   const context=await browser.newContext(),page=await context.newPage();
   if(capability==='rejected')await context.addInitScript(()=>{Element.prototype.requestFullscreen=function(){window.__deniedCalls=(window.__deniedCalls||0)+1;return Promise.reject(new DOMException('Test permission denial','NotAllowedError'))}});
   if(capability==='unavailable')await context.addInitScript(()=>{HTMLElement.prototype.requestFullscreen=undefined});
-  await page.goto(base+(lang==='fa'?'/fa':'')+'/gallery/');await page.locator('[data-model-open]').click();await page.waitForFunction(()=>document.querySelector('.model-stage').dataset.state==='ready');
+  await page.goto(base+(lang==='fa'?'/fa':'')+'/lab/');await page.locator('[data-model-open]').click();await page.waitForFunction(()=>document.querySelector('.model-stage').dataset.state==='ready');
   const result=await verifyFullscreen(page,ui[lang],{leaveActive:capability==='native'&&iteration%2===1});assert.equal(result.outcome,capability);
   if(capability==='rejected')assert.equal(await page.evaluate(()=>window.__deniedCalls),1);
   await page.locator('canvas').focus();await page.keyboard.press('ArrowLeft');const teardown=await verifyTeardown(page);

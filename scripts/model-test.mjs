@@ -8,13 +8,13 @@ const browser=await chromium.launch({headless:true,args:['--enable-unsafe-swifts
 const result={date:new Date().toISOString(),browser:await browser.version(),layouts:[],interactions:[],cleanup:[],fallbacks:[],errors:[]};
 const read=name=>fs.readFile(name,'utf8').then(JSON.parse),ui=await read('content/interactive-model.json'),definition=await read('assets/models/pavement-concept.json');
 assert.deepEqual(Object.keys(ui.en).sort(),Object.keys(ui.fa).sort());assert.equal(definition.classification,'conceptual-geometry');assert.equal(definition.ownerResearchAsset,false);
-const route=lang=>base+(lang==='fa'?'/fa':'')+'/gallery/';
+const route=lang=>base+(lang==='fa'?'/fa':'')+'/lab/';
 const ready=async p=>{await p.waitForFunction(()=>document.querySelector('.model-stage').dataset.state==='ready');await p.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))))};
 const fingerprint=async p=>{await p.locator('canvas').focus();await p.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))));return crypto.createHash('sha256').update(await p.locator('canvas').screenshot()).digest('hex')};
 try{
  // Normal navigation must never request the 3D module, library or model data.
  const isolation=await browser.newContext(),ip=await isolation.newPage(),requests=[];ip.on('request',r=>requests.push(new URL(r.url()).pathname));
- for(const path of ['/','/fa/','/about/','/research/','/projects/','/publications/','/gallery/','/fa/gallery/'])await ip.goto(base+path);
+ for(const path of ['/','/fa/','/about/','/research/','/projects/','/publications/','/gallery/','/fa/gallery/','/lab/','/fa/lab/'])await ip.goto(base+path);
  assert(!requests.some(p=>p.includes('/vendor/three/')||p.endsWith('/model-viewer.js')||p.includes('/models/')));
  assert(requests.filter(p=>p.endsWith('/model-launcher.js')).length===2);await isolation.close();
  for(const lang of['en','fa'])for(const[device,width,height]of[['desktop',1440,1000],['mobile',390,844]])for(const theme of['light','dark']){

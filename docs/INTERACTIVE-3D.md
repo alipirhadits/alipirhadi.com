@@ -1,6 +1,6 @@
 # Interactive engineering model maintenance
 
-The Phase 4 pilot is local development pending founder approval. It extends Gallery without changing public URLs or the existing image/video viewer. One entry shows a generic conceptual pavement assembly. It is not an owner research project, a validated pavement design, or an ANSYS Fluent/ABAQUS result.
+The Phase 4 pilot has been released. In the pending editorial transformation, its canonical workspace moves to `/lab/` and `/fa/lab/`; the original Gallery model entry links to that workspace. Existing image/video inspection and public URLs remain available. The transformation requires separate founder approval. One entry shows a generic conceptual pavement assembly. It is not an owner research project, a validated pavement design, or an ANSYS Fluent/ABAQUS result.
 
 ## Rendering decision
 
@@ -16,7 +16,7 @@ To rebuild the dependency, retrieve the exact Three archive in `SOURCE.json`, ve
 - Four surface boxes and an illustrative wheel pair carry distinct component IDs. Aggregate detail uses a deterministic seed-42 linear congruential generator and instanced low-poly grains. This is visual decoration, not a packing, mechanical or transport calculation; it does not claim to duplicate the original NumPy random sequence.
 - Material colors indicate components only. Wireframe is the tessellation of graphics surfaces, not a computational analysis mesh. No physical load, stress, displacement, velocity, temperature or pressure field is calculated or fabricated. There are no analysis elements or numerical-field arrays in this asset.
 - The existing original pavement PNG/WebP remains the static fallback and original-image link. Its bytes, scientific provenance and all other original engineering assets remain unchanged.
-- `content/interactive-model.json` supplies paired EN/FA labels, captions and instructions. `scripts/interactive.mjs` emits the single gallery entry and native dialog. Classification is conceptual and the production approval flag remains false pending explicit release approval.
+- `content/interactive-model.json` supplies paired EN/FA labels, captions and instructions. `scripts/interactive.mjs` emits the single canonical Lab entry and native dialog. Classification remains conceptual; replacement assets require explicit approval.
 
 The initial renderer intentionally accepts only the defined conceptual schema. It must reject an unsupported classification rather than mislabel data. Future approved glTF 2.0/GLB surface exports can use a separate loader adapter with the same dialog/control/lifecycle contract; an actual glTF importer is **not implemented or claimed** in this pilot. Fluent case/data and ABAQUS ODB files are not supported browser formats.
 

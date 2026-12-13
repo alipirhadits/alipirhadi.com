@@ -8,7 +8,7 @@ const context=await browser.newContext({viewport:{width:1440,height:1000}}),page
 page.on('pageerror',e=>results.errors.push(e.message));page.on('response',r=>{if(r.url().startsWith(base)&&r.status()>=400&&!r.url().includes('missing-test'))results.errors.push(`${r.status()} ${r.url()}`)});
 for(const lang of ['en','fa'])for(const [name,width,height] of [['desktop',1440,1000],['tablet',820,1180],['mobile',390,844],['compact',360,800],['small',320,740]]){
  await page.setViewportSize({width,height});
- for(const key of ['','about/','research/','publications/','projects/','gallery/','awards/','cv/','contact/']){
+ for(const key of ['','about/','research/','publications/','projects/','gallery/','awards/','cv/','contact/','lab/']){
  const url=(lang==='fa'?'/fa/':'/')+key;await page.goto(base+url);await page.evaluate(()=>document.fonts.ready);
  const metrics=await page.evaluate(()=>({width:innerWidth,scroll:document.documentElement.scrollWidth,lang:document.documentElement.lang,dir:document.documentElement.dir,title:document.title,loadMs:Math.round(performance.getEntriesByType('navigation')[0].loadEventEnd),transferBytes:performance.getEntriesByType('resource').reduce((s,r)=>s+r.transferSize,0)}));
  assert(metrics.scroll<=width,`${url} ${name} overflow: ${metrics.scroll} > ${width}`);assert.equal(metrics.lang,lang);assert.equal(metrics.dir,lang==='fa'?'rtl':'ltr');results.pages.push({url,viewport:name,...metrics});
