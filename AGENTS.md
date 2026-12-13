@@ -11,6 +11,11 @@ This repository is a public bilingual engineering portfolio. Read README.md and 
 
 ## Development requirements
 
+- Intermediate test failures during authorized development are diagnostic evidence: investigate, make narrowly scoped corrections, and retest without requesting approval for routine debugging. Keep evidence of failures and their resolutions local.
+- Unresolved required test failures prohibit merging and deployment. Release only after all required checks pass and release authorization exists; a passing local run does not override a failed required CI check.
+- Significant changes to scope, architecture, dependencies, cost, security or confidentiality require founder approval. If a root cause cannot be established after reasonable investigation, report the blocker and request direction. Existing scientific and public-content approval gates remain in force.
+- New production dependencies and discovered security or confidentiality risks require founder approval even when the proposed code change is small.
+
 - Keep English at `/` as the default and Persian at `/fa/`, with `lang`, `dir`, canonical, and reciprocal hreflang tags. Change substantive English and Persian copy together in `content/en.json`, `content/fa.json`, and bilingual content fields.
 - Preserve `CNAME` byte for byte, GitHub Pages deployment from `main` root, and `.nojekyll`. Do not change DNS, hosting, deployment source, or access settings. Work on a development branch and prepare a PR; owner reviews before merging.
 - Edit structured content, not generated HTML. Run `node scripts/build.mjs` and commit generated root pages alongside sources. Do not introduce a server runtime or paid dependency.

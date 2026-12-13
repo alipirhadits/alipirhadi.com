@@ -2,7 +2,7 @@
 
 # Ali Pirhadi Tavandashti — engineering & research
 
-A bilingual, dependency-free static portfolio for [alipirhadi.com](https://alipirhadi.com). English is the default; Persian lives at `/fa/`. Generated HTML is committed at the repository root for the existing GitHub Pages **main / root** publishing configuration. No server runtime, account service, analytics, database, or paid hosting is required.
+A bilingual static portfolio for [alipirhadi.com](https://alipirhadi.com), with a Node-built static architecture and an optional locally hosted Three.js gallery pilot. English is the default; Persian lives at `/fa/`. Generated HTML is committed at the repository root for the existing GitHub Pages **main / root** publishing configuration. No server runtime, account service, analytics, database, or paid hosting is required.
 
 ## Architecture
 
@@ -55,6 +55,8 @@ Only `verification.status: "verified"` records render or count. Counts, filters,
 BibTeX is generated per verified record with author metadata under `assets/publications/`. Article numbers use `eid`; pages use `pages`. Export does not invent final pagination for online-first papers. Keep original titles, author spellings, venues, and identifiers in both languages. The owner name is emphasized in citations without altering it. Before promoting a queued record, confirm complete authorship and published-paper versus presentation classification.
 
 ## Scientific showcase
+
+The optional [interactive 3D pilot](docs/INTERACTIVE-3D.md) is a single conceptual pavement assembly, loaded only on explicit request in Gallery. Its pinned MIT-licensed renderer is locally hosted; unrelated pages load no 3D runtime. The documentation covers controls, scientific boundaries, asset formats/replacement, vendor reproducibility, cleanup and focused tests. The pilot remains on its development branch pending founder approval.
 
 See [the component and scientific-media workflow](docs/SCIENTIFIC-SHOWCASE.md) for the shared case-study templates, classified gallery, evidence gates, asset replacement and focused regression tests. Demonstrations remain separate from owner project records.
 

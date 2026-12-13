@@ -23,7 +23,7 @@ const browser=await chromium.launch({headless:true,...(process.env.CHROME_PATH?{
 const base=process.env.PREVIEW_URL||'http://127.0.0.1:4187',out={languages:[],heroBounds:[],errors:[]};
 try{for(const lang of ['en','fa']){
  const context=await browser.newContext({viewport:{width:1440,height:1000},reducedMotion:'reduce'}),p=await context.newPage();p.on('pageerror',e=>out.errors.push(e.message));const prefix=lang==='fa'?'/fa':'',visible=()=>p.locator('[data-gallery-item]:visible');
- await p.goto(base+prefix+'/gallery/');assert.equal(await visible().count(),9);
+ await p.goto(base+prefix+'/gallery/');assert.equal(await visible().count(),10);
  await p.locator('#gallery-discipline').selectOption('cfd');assert.equal(await visible().count(),3);
  await visible().first().locator('[data-visual]').click();const title=await p.locator('#visual-title').innerText();assert(await p.locator('#visual-original').getAttribute('href'));assert((await p.locator('#visual-method').innerText()).length>30);
  await p.locator('[data-visual-next]').click();assert.notEqual(await p.locator('#visual-title').innerText(),title);
@@ -32,8 +32,8 @@ try{for(const lang of ['en','fa']){
  await p.locator('[data-visual-next]').click();assert.equal(await p.locator('#visual-title').innerText(),title);assert.equal(await p.locator('#visual-video').count(),0);
  await p.keyboard.press('Escape');assert(await visible().first().locator('[data-visual]').evaluate(e=>e===document.activeElement));
  await p.locator('#gallery-discipline').selectOption('pavement');await p.locator('#gallery-classification').selectOption('computed');assert.equal(await visible().count(),0);assert(await p.locator('#gallery-empty').isVisible());
- await p.locator('#gallery-filters button[type=reset]').click();await p.waitForFunction(()=>document.querySelector('#gallery-count').textContent==='9');assert.equal(await visible().count(),9);
- for(const category of ['fem','thermal','porous','pavement','experiments','computing']){await p.locator('#gallery-discipline').selectOption(category);assert.equal(await visible().count(),1);await visible().first().locator('[data-visual]').click();assert(await p.locator('[data-visual-next]').isDisabled());await p.keyboard.press('Escape')}
+ await p.locator('#gallery-filters button[type=reset]').click();await p.waitForFunction(()=>document.querySelector('#gallery-count').textContent==='10');assert.equal(await visible().count(),10);
+ for(const category of ['fem','thermal','porous','pavement','experiments','computing']){await p.locator('#gallery-discipline').selectOption(category);assert.equal(await visible().count(),category==='pavement'?2:1);await visible().first().locator('[data-visual]').click();assert(await p.locator('[data-visual-next]').isDisabled());await p.keyboard.press('Escape')}
  await p.locator('#gallery-discipline').selectOption('');await p.locator('#gallery-classification').selectOption('verification');assert.equal(await visible().count(),1);
  await visible().first().locator('[data-visual]').click();for(let i=0;i<18;i++){await p.keyboard.press(i<12?'Tab':'Shift+Tab');assert(await p.locator('#visual-dialog').evaluate(d=>d.contains(document.activeElement)))}await p.keyboard.press('Escape');
  for(const key of ['research','projects']){await p.goto(base+prefix+'/'+key+'/');assert.equal(await p.locator('.scientific-study').count(),3);for(const detail of await p.locator('.case-details').all()){await detail.locator('summary').click();assert((await detail.locator('dd').allTextContents()).every(x=>x.length>10))}assert.equal(await p.locator('.owner-study').count(),0)}
@@ -42,7 +42,7 @@ try{for(const lang of ['en','fa']){
  await p.goto(base+prefix+'/');assert.equal(await p.locator('.showcase-grid img').count(),4);assert.equal(await p.locator('img[src*="flow-section"]').count(),0);
  for(const section of await p.locator('.engineering,.demonstrations,.publications').all()){await section.scrollIntoViewIfNeeded();assert(await section.evaluate(e=>e.getBoundingClientRect().height>200));}
  if(lang==='fa')for(const width of [1440,1280,1024,820,601,390,320]){await p.setViewportSize({width,height:1000});await p.evaluate(()=>document.fonts.ready);const b=await p.locator('.hero-art img').boundingBox();assert(b.x>=-1&&b.x+b.width<=width+1,'Full Persian image and legend must stay in viewport');assert.equal(await p.locator('.hero-art img').evaluate(i=>getComputedStyle(i).objectFit),'contain');out.heroBounds.push({viewport:width,...b})}
- out.languages.push({lang,passed:['nine classified visuals','combined filters / empty / reset','all discipline categories','filtered viewer navigation and wrap','RTL arrow keys','original image links and scientific captions','native animation controls / pause / cleanup','keyboard focus trap and restoration','three evidence-based case studies','approval gates','four distinct homepage disciplines','offscreen section rendering on scroll']});await context.close();
+ out.languages.push({lang,passed:['nine classified figures plus one interactive model','combined filters / empty / reset','all discipline categories','filtered viewer navigation and wrap','RTL arrow keys','original image links and scientific captions','native animation controls / pause / cleanup','keyboard focus trap and restoration','three evidence-based case studies','approval gates','four distinct homepage disciplines','offscreen section rendering on scroll']});await context.close();
 }
 assert.equal(out.errors.length,0);
 }finally{await fs.mkdir('.local/phase3',{recursive:true});await fs.writeFile('.local/phase3/showcase-results.json',JSON.stringify(out,null,2));await browser.close()}
