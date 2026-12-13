@@ -2,6 +2,7 @@ import fs from 'node:fs/promises';
 import assert from 'node:assert/strict';
 import crypto from 'node:crypto';
 import {createRequire} from 'node:module';
+import {verifyFullscreen} from './fullscreen-test.mjs';
 const require=createRequire(import.meta.url),{chromium}=require('playwright'),base=process.env.PREVIEW_URL||'http://127.0.0.1:4187';
 const browser=await chromium.launch({headless:true,args:['--enable-unsafe-swiftshader'],...(process.env.CHROME_PATH?{executablePath:process.env.CHROME_PATH}:{})});
 const result={date:new Date().toISOString(),browser:await browser.version(),layouts:[],interactions:[],cleanup:[],fallbacks:[],errors:[]};
@@ -36,7 +37,7 @@ try{
    const start=await fingerprint(p);await cdp.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[point(x,y,0)]});await cdp.send('Input.dispatchTouchEvent',{type:'touchMove',touchPoints:[point(x+45,y+25,0)]});await cdp.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});assert.notEqual(await fingerprint(p),start);
    const beforePinch=await fingerprint(p);await cdp.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[point(x-35,y,0),point(x+35,y,1)]});await cdp.send('Input.dispatchTouchEvent',{type:'touchMove',touchPoints:[point(x-65,y,0),point(x+65,y,1)]});await cdp.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});assert.notEqual(await fingerprint(p),beforePinch);const beforeTouchPan=await fingerprint(p);await cdp.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[point(x-35,y,0),point(x+35,y,1)]});await cdp.send('Input.dispatchTouchEvent',{type:'touchMove',touchPoints:[point(x-15,y+20,0),point(x+55,y+20,1)]});await cdp.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});assert.notEqual(await fingerprint(p),beforeTouchPan);result.interactions.push({lang,theme,touch:'one-finger orbit and two-finger pinch/pan events dispatched'});await cdp.detach();
   }
-  const hasFullscreen=await p.locator('#model-fullscreen').isEnabled();if(hasFullscreen)await p.locator('#model-fullscreen').click();if(await p.evaluate(()=>!!document.fullscreenElement)){await p.waitForFunction(()=>document.querySelector('#model-fullscreen').getAttribute('aria-pressed')==='true');await p.locator('#model-fullscreen').click();assert(await p.evaluate(()=>!document.fullscreenElement))}else assert((await p.locator('#model-status').innerText()).includes(ui[lang].fullscreenError));
+  const fullscreen=await verifyFullscreen(p,ui[lang]);result.interactions.push({lang,device,theme,fullscreen});console.log('Fullscreen transition',JSON.stringify({lang,device,theme,...fullscreen}));
   const currentTheme=await p.locator('html').getAttribute('data-theme');await p.evaluate(()=>document.documentElement.dataset.theme=document.documentElement.dataset.theme==='dark'?'light':'dark');assert.notEqual(await p.locator('html').getAttribute('data-theme'),currentTheme);
   // Real Tab events must stay in the modal and leave the canvas normally.
   await p.locator('canvas').focus();await p.keyboard.press('Tab');assert(!await p.locator('canvas').evaluate(c=>c===document.activeElement));for(let i=0;i<20;i++){await p.keyboard.press(i<15?'Tab':'Shift+Tab');assert(await p.locator('#engineering-model-dialog').evaluate(d=>d.contains(document.activeElement)))}
